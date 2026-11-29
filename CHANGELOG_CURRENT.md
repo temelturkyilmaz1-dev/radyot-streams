@@ -1,5 +1,16 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 29 Kasım 2026 — Kalıcı logo güvenlik kontrolü
+
+- COOL FM 89.3, Mega 106.9 WMEG, Radio Coco FM Hits 94.9, Radio Koyeba
+  104.9 ve Asosye 99.7 FM dış site/favikon bağlantılarından çıkarılıp yerel
+  kaynak dosyaları ve Cloudflare WebP adreslerine geçirildi.
+- Beş gerçek istasyon logosu koyu tema üzerinde görsel olarak doğrulandı.
+- GitHub yayınlama akışına kalıcı koruma eklendi: “Yeni Eklenenler” içindeki bir
+  kanal dış site logosu kullanırsa veya Cloudflare logosunun yerel kaynak dosyası
+  bulunmazsa işlem artık katalog yayımlanmadan önce hata vererek duracak.
+- Commit, push ve pull yapılmadı.
+
 ## 29 Kasım 2026 — Dünyanın en çok dinlenen müzik radyoları denetimi
 
 - Kullanıcının sağladığı 100 istasyonluk PDF, mevcut katalogla ad, ülke,

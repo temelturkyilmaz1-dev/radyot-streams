@@ -161,6 +161,34 @@ jobs:
                   if path.is_file() and path.suffix.lower() in supported
               ) if logo_dir.exists() else []
               stems = {path.stem for path in source_files}
+              invalid_new_logos = []
+              missing_new_sources = []
+              for station in stations:
+                  if not isinstance(station, dict) or station.get("newlyAdded") is not True:
+                      continue
+                  key = cloudflare_logo_key(station)
+                  if key is None:
+                      invalid_new_logos.append(
+                          f"{station.get('name', station.get('id', 'Bilinmeyen kanal'))}: "
+                          f"{station.get('logo', 'logo yok')}"
+                      )
+                      continue
+                  stem = pathlib.PurePosixPath(key).stem
+                  if stem not in stems:
+                      missing_new_sources.append(
+                          f"{station.get('name', station.get('id', 'Bilinmeyen kanal'))}: logos/{stem}.*"
+                      )
+              if invalid_new_logos:
+                  raise SystemExit(
+                      "Yeni Eklenenler içindeki kanallar dış site logosu kullanamaz. "
+                      "Logo önce logos/ klasörüne alınmalı ve Cloudflare adresi kullanılmalı:\n- "
+                      + "\n- ".join(invalid_new_logos)
+                  )
+              if missing_new_sources:
+                  raise SystemExit(
+                      "Yeni Eklenenler içindeki Cloudflare logolarının yerel kaynak dosyası eksik:\n- "
+                      + "\n- ".join(missing_new_sources)
+                  )
               missing = []
               for url in sorted(new_logo_urls):
                   filename = pathlib.PurePosixPath(urllib.parse.urlparse(url).path).name
