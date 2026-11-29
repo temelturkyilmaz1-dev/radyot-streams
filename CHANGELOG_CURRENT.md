@@ -1,5 +1,21 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 29 Kasım 2026 — Dünyanın en çok dinlenen müzik radyoları denetimi
+
+- Kullanıcının sağladığı 100 istasyonluk PDF, mevcut katalogla ad, ülke,
+  resmî site ve yayın adresi üzerinden karşılaştırıldı.
+- Katalogda bulunmayan ve uygulamada doğrudan ses verdiği doğrulanan 43 müzik
+  radyosu eklendi. KEXP 90.3 FM ile LOS40 Colombia'nın zaten katalogda olduğu
+  belirlenerek mükerrer kayıt oluşturulmadı.
+- Yeni kanalların logoları yerel `logos/new_pdf100_*` kaynaklarına alındı;
+  koyu tema ve okunabilirlik kontrolünde zayıf kalan BBC, Absolute Radio,
+  Kerrang, Radio ZET, Radio Deejay, RTÉ 2fm, Russkoe Radio, Virgin Radio UK,
+  TSF Jazz, 947, FIP ve Radio 100 görselleri daha net kaynaklarla değiştirildi.
+- Çalışmayan, 404/451 döndüren, geçici anahtar kullanan veya yalnız web
+  oynatıcısında çalışan PDF kayıtları yanlış veri üretmemek için eklenmedi.
+- Önceki yeni işaretleri kapatıldı; yalnız bu 43 kayıt yeni bırakıldı. Katalog
+  toplamı 1700'den 1743'e yükseldi. Commit, push ve pull yapılmadı.
+
 ## 25 Kasım 2026 — Luxembourg Global Radio
 
 - Luxembourg Global Radio, resmî 192 kbps MP3 yayını, Lüksemburg konumu,
