@@ -1,5 +1,13 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — Metal Radio Live logo düzeltmesi
+
+- KMET-DB MetalRadio LIVE kanalının yanlış logosu, kullanıcının sağladığı
+  gerçek Metal Radio Live logosuyla değiştirildi.
+- Yeni görsel GitHub `logos/` kaynağına alındı; katalogdaki standart
+  Cloudflare WebP adresi korunarak diğer logolarla aynı yayınlama akışı
+  kullanıldı. Commit, push ve pull yapılmadı.
+
 ## 10 Aralık 2026 — Kullanıcı logolarıyla 7 ek radyo
 
 - Kullanıcının sağladığı gerçek logolarla Evrensel FM 96.6, Radyo Antalya
