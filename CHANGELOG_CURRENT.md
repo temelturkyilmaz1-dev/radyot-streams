@@ -1,15 +1,20 @@
 # Henüz paketlenmemiş değişiklikler
 
-## 10 Aralık 2026 — Dolu Radyo 95.5
+## 10 Aralık 2026 — Dolu Radyo ve yedi yeni radyo
 
 - Dolu Radyo 95.5; doğrudan 128 kbps MP3 yayını, resmî web sayfası,
   Sakarya/Adapazarı konumu, frekansı ve görünür resmî logosuyla eklendi.
-- Önceki yeni işaretleri kapatıldı; yalnız Dolu Radyo 95.5 yeni bırakıldı.
-  Katalog toplamı 1768'den 1769'a yükseldi.
-- Verilen diğer adaylar mükerrerlik veya doğrudan yayın/istasyon kimliği
-  doğrulanamadığı için hatalı kayıt oluşturulmaması amacıyla eklenmedi.
-  BesteFM'in tek bir radyo değil, genel radyo arama/oynatma sitesi olduğu
-  doğrulandı. Commit, push ve pull yapılmadı.
+- Radyo Sahil 95.0, Boğaz FM 95.8, Bodrum FM 101.7, Bil Web Radyo,
+  Aktif FM 91.7, Afra Radyo ve World Hits Radio; doğrudan yayınları,
+  konumları ve kalıcı logolarıyla topluca eklendi.
+- Katalogdaki Danceland mükerrer oluşturulmadan resmî web sitesi, ana/yedek
+  yayınları, Birleşik Krallık konumu ve resmî logosuyla güncellendi.
+- Önceki yeni işaretleri kapatıldı; yalnız son yedi kayıt yeni bırakıldı.
+  Katalog toplamı 1768'den 1776'ya yükseldi.
+- Ediz FM için bulunan akışın `RADYO SLOW` çaldığı doğrulandığından yanlış
+  kayıt eklenmedi. Defected Radio ve Çınar FM için güvenilir doğrudan yayın
+  doğrulanamadı. BesteFM tek bir istasyon değil, genel radyo oynatıcısıdır.
+  Commit, push ve pull yapılmadı.
 
 ## 10 Aralık 2026 — Metal Radio Live logo düzeltmesi
 

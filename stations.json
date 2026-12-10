@@ -16716,12 +16716,13 @@
       "name": "Danceland",
       "enabled": true,
       "urls": [
+        "https://likeradiostream.com/danceland",
         "https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8"
       ],
-      "website": "https://radyohome.com/radyolar/danceland",
+      "website": "https://danceland.radio/",
       "content": "Dans ve elektronik müzik",
-      "location": "İstanbul, Türkiye",
-      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/migrated_5d38fefe6ce901126658.webp",
+      "location": "Birleşik Krallık",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_danceland_radio.webp",
       "newlyAdded": false
     },
     {
@@ -21611,7 +21612,14 @@
     {"id":"new_radyo_zile","name":"Radyo Zile","urls":["https://radyozile.ozelip.com/8114/stream"],"website":"https://www.radyozile.com/","content":"Türkçe pop, yerel haber ve eğlence programları","location":"Zile, Tokat, Türkiye","frequency":"93.5 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_radyo_zile.webp","newlyAdded":false},
     {"id":"new_unutamam_fm","name":"UnutamamFM","urls":["https://radyo.unutamam.net:8154/;stream.mp3"],"website":"https://www.unutamam.net/","content":"Türkçe pop, slow, fantezi, nostalji, şiir ve canlı DJ yayınları","location":"İstanbul, Türkiye","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_unutamam_fm.webp","newlyAdded":false},
     {"id":"new_radio_turk","name":"Radio Türk","urls":["https://radyo.yayindakiler.com:6191/;stream.mp3"],"website":"https://radioturk.com.tr/","content":"Türkçe müzik, kültür, eğlence ve sohbet programları","location":"Türkiye","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_radio_turk.webp","newlyAdded":false},
-    {"id":"new_dolu_radyo_95_5","name":"Dolu Radyo 95.5","urls":["https://sslyayin.radyoyayini.com:7070/stream"],"website":"https://www.haberfokus.com/dolu-radyo","content":"Türkçe pop, slow, yerel haber ve karma müzik","location":"Adapazarı, Sakarya, Türkiye","frequency":"95.5 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_dolu_radyo_95_5.webp","newlyAdded":true}
+    {"id":"new_dolu_radyo_95_5","name":"Dolu Radyo 95.5","urls":["https://sslyayin.radyoyayini.com:7070/stream"],"website":"https://www.haberfokus.com/dolu-radyo","content":"Türkçe pop, slow, yerel haber ve karma müzik","location":"Adapazarı, Sakarya, Türkiye","frequency":"95.5 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_dolu_radyo_95_5.webp","newlyAdded":false},
+    {"id":"new_radyo_sahil_95_0","name":"Radyo Sahil 95.0","urls":["https://radyo1.radyo-dinle.tc/8056/stream"],"website":"https://www.radyosahil.com.tr/","content":"Türkçe pop, nostalji, yerel haber ve eğlence","location":"Aliağa, İzmir, Türkiye","frequency":"95.0 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_radyo_sahil_95_0.webp","newlyAdded":true},
+    {"id":"new_bogaz_fm_95_8","name":"Boğaz FM 95.8","urls":["https://radyo.yayin.com.tr:5938/"],"website":"https://www.bogazfm.com/","content":"Türkçe pop, arabesk ve yerel programlar","location":"Çanakkale, Türkiye","frequency":"95.8 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_bogaz_fm_95_8.webp","newlyAdded":true},
+    {"id":"new_bodrum_fm_101_7","name":"Bodrum FM 101.7","urls":["https://live.bodrumfm.org/stream.mp3"],"website":"https://bodrumfm.org/","content":"Türkçe pop, yabancı hitler ve kesintisiz müzik","location":"Bodrum, Muğla, Türkiye","frequency":"101.7 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_bodrum_fm_101_7.webp","newlyAdded":true},
+    {"id":"new_bil_web_radyo","name":"Bil Web Radyo","urls":["https://radyohost.ugnhosting.com/8014/stream"],"website":"https://bilebilirsin.com/anasayfa.php","content":"Türkçe pop, slow ve karma müzik","location":"Türkiye","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_bil_web_radyo.webp","newlyAdded":true},
+    {"id":"new_aktif_fm_91_7","name":"Aktif FM 91.7","urls":["https://herkesmobil.com:8443/;"],"website":"https://aktiffm.com.tr/","content":"Türkçe pop ve güncel hitler","location":"Aliağa, İzmir, Türkiye","frequency":"91.7 FM","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_aktif_fm_91_7.webp","newlyAdded":true},
+    {"id":"new_afra_radyo","name":"Afra Radyo","urls":["https://radyo.yayin.com.tr:5714/stream"],"website":"https://www.afraradyo.com/","content":"Türkçe pop, alternatif ve karma müzik","location":"Türkiye","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_afra_radyo.webp","newlyAdded":true},
+    {"id":"new_world_hits_radio","name":"World Hits Radio","urls":["https://stream.zeno.fm/6vytsnbkb8zuv"],"website":"https://www.worldhitsradio.com/","content":"Uluslararası pop ve güncel hitler; İspanyolca","location":"Şili","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_world_hits_radio.webp","newlyAdded":true}
   ],
   "catalogPolicy": {
     "workingStreamRequired": true,
