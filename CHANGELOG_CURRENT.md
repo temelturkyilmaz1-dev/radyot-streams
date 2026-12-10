@@ -1,5 +1,22 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — Türkiye ağırlıklı 18 radyo
+
+- Kullanıcının verdiği liste mevcut katalogla karşılaştırıldı; daha
+  önce bulunan 10 kayıt için mükerrer oluşturulmadı.
+- Doğrudan ses yayını çalışan ve gerçek, okunabilir logosu bulunan 18 radyo
+  eklendi: Eker Radyo, Fark Radyo, Gökkuşağı Radyo, Hocwan Radyo, HOT 97,
+  Mexalounge Radio, Mix A Mix FM, Radyo Bilkent, Radyo Duygusal, Radyo İyi,
+  Radyo Kulüp, Malatya Radyo Pötürgeli, Radyo Yankı, San Radio, Serhat FM,
+  Ses FM 91.1, Soft Radyo ve TürkRock FM.
+- Yeni logolar yerel `logos/new_*` kaynaklarına alındı ve koyu tema üzerinde
+  görsel olarak kontrol edildi; katalogda kalıcı Cloudflare WebP adresleri
+  kullanıldı.
+- TV yayını, yayın radyosu olmayan site, çalışmayan/doğrulanamayan akış veya
+  kalitesiz/okunmaz logo nedeniyle kalan adaylar eklenmedi.
+- Önceki yeni işaretleri kapatıldı; yalnızca bu 18 kayıt yeni bırakıldı.
+  Katalog toplamı 1743'ten 1761'e yükseldi. Commit, push ve pull yapılmadı.
+
 ## 29 Kasım 2026 — Kalıcı logo güvenlik kontrolü
 
 - COOL FM 89.3, Mega 106.9 WMEG, Radio Coco FM Hits 94.9, Radio Koyeba
