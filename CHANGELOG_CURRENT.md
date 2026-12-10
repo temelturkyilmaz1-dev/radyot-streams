@@ -1,5 +1,16 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — Dolu Radyo 95.5
+
+- Dolu Radyo 95.5; doğrudan 128 kbps MP3 yayını, resmî web sayfası,
+  Sakarya/Adapazarı konumu, frekansı ve görünür resmî logosuyla eklendi.
+- Önceki yeni işaretleri kapatıldı; yalnız Dolu Radyo 95.5 yeni bırakıldı.
+  Katalog toplamı 1768'den 1769'a yükseldi.
+- Verilen diğer adaylar mükerrerlik veya doğrudan yayın/istasyon kimliği
+  doğrulanamadığı için hatalı kayıt oluşturulmaması amacıyla eklenmedi.
+  BesteFM'in tek bir radyo değil, genel radyo arama/oynatma sitesi olduğu
+  doğrulandı. Commit, push ve pull yapılmadı.
+
 ## 10 Aralık 2026 — Metal Radio Live logo düzeltmesi
 
 - KMET-DB MetalRadio LIVE kanalının yanlış logosu, kullanıcının sağladığı
