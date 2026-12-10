@@ -1,16 +1,18 @@
 package com.radyo.turkiyeradyolari
 
+import android.Manifest
 import android.animation.ObjectAnimator
 import android.animation.ValueAnimator
-import android.app.Activity
-import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.speech.RecognizerIntent
+import android.speech.RecognitionListener
+import android.speech.SpeechRecognizer
 import android.text.InputType
 import android.view.Gravity
 import android.view.KeyEvent
@@ -24,6 +26,7 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
@@ -64,14 +67,15 @@ class TvMainActivity : AppCompatActivity(), RadioPlayerManager.Listener {
     private var albumUrl: String? = null
     private var showingAlbumArt = false
     private var liveBlink: ObjectAnimator? = null
-    private val voiceSearchLauncher = registerForActivityResult(
-        ActivityResultContracts.StartActivityForResult()
-    ) { result ->
-        if (result.resultCode != Activity.RESULT_OK) return@registerForActivityResult
-        val alternatives = result.data
-            ?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)
-            .orEmpty()
-        applyVoiceSearchResults(alternatives)
+    private var speechRecognizer: SpeechRecognizer? = null
+    private val microphonePermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) beginVoiceRecognition()
+        else {
+            Toast.makeText(this, "Sesli arama için mikrofon izni gerekli", Toast.LENGTH_LONG).show()
+            showTextSearch()
+        }
     }
     private val artworkHandler = Handler(Looper.getMainLooper())
     private val ambientHandler = Handler(Looper.getMainLooper())
@@ -272,17 +276,52 @@ class TvMainActivity : AppCompatActivity(), RadioPlayerManager.Listener {
 
     private fun startVoiceSearch() {
         updateSectionSelection(voice = true)
+        if (!SpeechRecognizer.isRecognitionAvailable(this)) {
+            Toast.makeText(this, "Bu cihazda uygulama içi ses tanıma bulunamadı", Toast.LENGTH_SHORT).show()
+            showTextSearch()
+            return
+        }
+        if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) !=
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            microphonePermissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
+            return
+        }
+        beginVoiceRecognition()
+    }
+
+    private fun beginVoiceRecognition() {
+        val recognizer = speechRecognizer ?: SpeechRecognizer.createSpeechRecognizer(this).also {
+            speechRecognizer = it
+            it.setRecognitionListener(object : RecognitionListener {
+                override fun onReadyForSpeech(params: Bundle?) = Unit
+                override fun onBeginningOfSpeech() = Unit
+                override fun onRmsChanged(rmsdB: Float) = Unit
+                override fun onBufferReceived(buffer: ByteArray?) = Unit
+                override fun onEndOfSpeech() = Unit
+                override fun onPartialResults(partialResults: Bundle?) = Unit
+                override fun onEvent(eventType: Int, params: Bundle?) = Unit
+                override fun onError(error: Int) {
+                    Toast.makeText(this@TvMainActivity, "Ses anlaşılamadı, tekrar deneyin", Toast.LENGTH_SHORT).show()
+                    updateSectionSelection(all = stations === allStations)
+                }
+                override fun onResults(results: Bundle?) {
+                    applyVoiceSearchResults(
+                        results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION).orEmpty()
+                    )
+                }
+            })
+        }
         val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
             putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
             putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault().toLanguageTag())
             putExtra(RecognizerIntent.EXTRA_PROMPT, "Radyo adını söyleyin")
             putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 8)
-            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
+            putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
+            putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, packageName)
         }
-        try {
-            voiceSearchLauncher.launch(intent)
-        } catch (_: ActivityNotFoundException) {
-            Toast.makeText(this, "Bu cihazda sesli arama bulunamadı", Toast.LENGTH_SHORT).show()
+        runCatching { recognizer.startListening(intent) }.onFailure {
+            Toast.makeText(this, "Sesli arama başlatılamadı", Toast.LENGTH_SHORT).show()
             showTextSearch()
         }
     }
@@ -688,6 +727,8 @@ class TvMainActivity : AppCompatActivity(), RadioPlayerManager.Listener {
     }
 
     override fun onDestroy() {
+        speechRecognizer?.destroy()
+        speechRecognizer = null
         ambientHandler.removeCallbacksAndMessages(null)
         artworkHandler.removeCallbacksAndMessages(null)
         liveBlink?.cancel()

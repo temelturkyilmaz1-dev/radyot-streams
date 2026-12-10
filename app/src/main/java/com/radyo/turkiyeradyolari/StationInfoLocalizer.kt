@@ -21,7 +21,7 @@ object StationInfoLocalizer {
         "Portekiz" to Country("Portugal", "Portugal", "pt"), "Danimarka" to Country("Denmark", "Dänemark", "dk"),
         "Romanya" to Country("Romania", "Rumänien", "ro"), "Filistin" to Country("Palestine", "Palästina", "ps"),
         "Birleşik Arap Emirlikleri" to Country("United Arab Emirates", "Vereinigte Arabische Emirate", "ae"),
-        "İskoçya" to Country("Scotland", "Schottland", "gb-sct"), "Güney Afrika" to Country("South Africa", "Südafrika", "za"),
+        "İskoçya" to Country("Scotland", "Schottland", "gb"), "Güney Afrika" to Country("South Africa", "Südafrika", "za"),
         "Vietnam" to Country("Vietnam", "Vietnam", "vn"), "Kolombiya" to Country("Colombia", "Kolumbien", "co"),
         "Malezya" to Country("Malaysia", "Malaysia", "my"), "Litvanya" to Country("Lithuania", "Litauen", "lt"),
         "Macaristan" to Country("Hungary", "Ungarn", "hu"), "Meksika" to Country("Mexico", "Mexiko", "mx"),
@@ -45,7 +45,62 @@ object StationInfoLocalizer {
         "Azerbaycan" to Country("Azerbaijan", "Aserbaidschan", "az"),
         "Güney Kore" to Country("South Korea", "Südkorea", "kr"),
         "Fas" to Country("Morocco", "Marokko", "ma"),
-        "Kuzey Kıbrıs Türk Cumhuriyeti" to Country("Northern Cyprus", "Nordzypern", "cy")
+        "Kuzey Kıbrıs Türk Cumhuriyeti" to Country("Northern Cyprus", "Nordzypern", "cy"),
+        "Estonya" to Country("Estonia", "Estland", "ee"),
+        "Surinam" to Country("Suriname", "Suriname", "sr"),
+        "Bolivya" to Country("Bolivia", "Bolivien", "bo"),
+        "Nikaragua" to Country("Nicaragua", "Nicaragua", "ni"),
+        "Ekvador" to Country("Ecuador", "Ecuador", "ec"),
+        "Mauritius" to Country("Mauritius", "Mauritius", "mu"),
+        "Jamaika" to Country("Jamaica", "Jamaika", "jm"),
+        "El Salvador" to Country("El Salvador", "El Salvador", "sv"),
+        "Arnavutluk" to Country("Albania", "Albanien", "al"),
+        "Ermenistan" to Country("Armenia", "Armenien", "am"),
+        "Singapur" to Country("Singapore", "Singapur", "sg"),
+        "Uganda" to Country("Uganda", "Uganda", "ug"),
+        "Reunion" to Country("Reunion", "Réunion", "re"),
+        "Endonezya" to Country("Indonesia", "Indonesien", "id"),
+        "Mısır" to Country("Egypt", "Ägypten", "eg"),
+        "Guatemala" to Country("Guatemala", "Guatemala", "gt"),
+        "Kosta Rika" to Country("Costa Rica", "Costa Rica", "cr"),
+        "Falkland Adaları" to Country("Falkland Islands", "Falklandinseln", "fk"),
+        "Haiti" to Country("Haiti", "Haiti", "ht"),
+        "Saint Helena" to Country("Saint Helena", "St. Helena", "sh"),
+        "Paraguay" to Country("Paraguay", "Paraguay", "py"),
+        "Kosova" to Country("Kosovo", "Kosovo", "xk"),
+        "Fransız Polinezyası" to Country("French Polynesia", "Französisch-Polynesien", "pf"),
+        "Nijerya" to Country("Nigeria", "Nigeria", "ng"),
+        "Fildişi Sahili" to Country("Ivory Coast", "Elfenbeinküste", "ci"),
+        "Papua Yeni Gine" to Country("Papua New Guinea", "Papua-Neuguinea", "pg"),
+        "Saint Vincent ve Grenadinler" to Country("Saint Vincent and the Grenadines", "St. Vincent und die Grenadinen", "vc"),
+        "Tayland" to Country("Thailand", "Thailand", "th"),
+        "Guam" to Country("Guam", "Guam", "gu"),
+        "Vanuatu" to Country("Vanuatu", "Vanuatu", "vu"),
+        "Namibya" to Country("Namibia", "Namibia", "na"),
+        "Lüksemburg" to Country("Luxembourg", "Luxemburg", "lu"),
+        "Honduras" to Country("Honduras", "Honduras", "hn"),
+        "Puerto Riko" to Country("Puerto Rico", "Puerto Rico", "pr"),
+        "Hong Kong" to Country("Hong Kong", "Hongkong", "hk"),
+        "Monako" to Country("Monaco", "Monaco", "mc"),
+        "Slovenya" to Country("Slovenia", "Slowenien", "si")
+    )
+    private val countryAliases = mapOf(
+        "The United States Of America" to "ABD",
+        "United States of America" to "ABD",
+        "The Netherlands" to "Hollanda",
+        "The Russian Federation" to "Rusya",
+        "The United Kingdom Of Great Britain And Northern Ireland" to "Birleşik Krallık",
+        "Nicaragua" to "Nikaragua",
+        "Costa Rica" to "Kosta Rika",
+        "Slovenia" to "Slovenya",
+        "Egypt" to "Mısır",
+        "Ukraine" to "Ukrayna",
+        "Brazil" to "Brezilya",
+        "Singapore" to "Singapur",
+        "Switzerland" to "İsviçre",
+        "Belgium" to "Belçika",
+        "Mexico" to "Meksika",
+        "France" to "Fransa"
     )
     private val turkishCities = listOf(
         "Adana", "Adıyaman", "Afyonkarahisar", "Ağrı", "Aksaray", "Amasya", "Ankara", "Antalya",
@@ -57,7 +112,7 @@ object StationInfoLocalizer {
         "Kırıkkale", "Kırklareli", "Kırşehir", "Kocaeli", "Konya", "Kütahya", "Malatya", "Manisa",
         "Mardin", "Mersin", "Muğla", "Muş", "Nevşehir", "Niğde", "Ordu", "Osmaniye", "Rize",
         "Sakarya", "Samsun", "Siirt", "Sinop", "Sivas", "Şanlıurfa", "Şırnak", "Tekirdağ",
-        "Tokat", "Trabzon", "Tunceli", "Uşak", "Van", "Yalova", "Yozgat", "Zonguldak"
+        "Tokat", "Trabzon", "Tunceli", "Uşak", "Van", "Yalova", "Yozgat", "Zonguldak", "Çukurova"
     )
 
     fun location(context: Context, radio: Radio, raw: String): String {
@@ -74,12 +129,27 @@ object StationInfoLocalizer {
     }
 
     fun countryCode(radio: Radio, raw: String): String {
-        countries.forEach { (tr, values) ->
+        raw.split(',', '•', '/').map(String::trim).filter(String::isNotBlank).forEach { segment ->
+            countryForExactName(segment)?.let { return it.code }
+        }
+        countryAliases.entries.sortedByDescending { it.key.length }.forEach { (alias, canonical) ->
+            if (raw.contains(alias, true)) return countries.getValue(canonical).code
+        }
+        countries.entries.sortedByDescending { it.key.length }.forEach { (tr, values) ->
             if (listOf(tr, values.en, values.de).any { raw.contains(it, true) }) return values.code
         }
         return if (turkishCities.any { raw.contains(it, true) } ||
             cityFromStationName(radio.name).isNotBlank() || radio.website.contains(".tr", true)
         ) "tr" else ""
+    }
+
+    private fun countryForExactName(value: String): Country? {
+        countryAliases.entries.firstOrNull { value.equals(it.key, true) }?.let { alias ->
+            return countries[alias.value]
+        }
+        return countries.entries.firstOrNull { (tr, values) ->
+            listOf(tr, values.en, values.de).any { value.equals(it, true) }
+        }?.value
     }
 
     fun city(raw: String): String {

@@ -220,15 +220,9 @@ class MainPagesAdapter(
                 .joinToString(" ").lowercase(TURKISH_LOCALE)
             RadioSearch.matches(radio, searchQuery) && when (activeFilter) {
                 R.id.filterNew -> RadioRepository.isRecentlyAdded(radio)
-                R.id.filterTurkey -> value.contains("türkiye") || value.contains("turkey") ||
-                    value.contains("türkçe") || value.contains("turkish") ||
-                    radio.website.lowercase(TURKISH_LOCALE).contains(".tr") ||
-                    TURKISH_LOCATIONS.any(value::contains)
-                R.id.filterWorld -> !(value.contains("türkiye") || value.contains("turkey") ||
-                    value.contains("türkçe") || value.contains("turkish") ||
-                    radio.website.lowercase(TURKISH_LOCALE).contains(".tr") ||
-                    TURKISH_LOCATIONS.any(value::contains))
-                R.id.filterRock -> listOf("rock", "metal", "alternative", "grunge").any(value::contains)
+                R.id.filterTurkey -> StationClassifier.isFromTurkey(radio)
+                R.id.filterWorld -> !StationClassifier.isFromTurkey(radio)
+                R.id.filterRock -> StationClassifier.isRockOrMetal(radio)
                 R.id.filterRetro -> listOf("80s", "1980", "90s", "1990", "oldies", "nostal").any(value::contains)
                 R.id.filterJazz -> listOf("jazz", "blues", "soul", "funk").any(value::contains)
                 else -> true
@@ -256,11 +250,5 @@ class MainPagesAdapter(
 
     companion object {
         private val TURKISH_LOCALE = Locale.forLanguageTag("tr-TR")
-        private val TURKISH_LOCATIONS = listOf(
-            "adana", "ankara", "antalya", "balıkesir", "bursa", "çanakkale", "denizli",
-            "diyarbakır", "edirne", "erzurum", "eskişehir", "gaziantep", "istanbul", "izmir",
-            "kayseri", "kocaeli", "konya", "malatya", "manisa", "mersin", "muğla", "samsun",
-            "sivas", "tekirdağ", "trabzon", "şanlıurfa", "uşak", "zonguldak"
-        )
     }
 }

@@ -93,9 +93,9 @@ class AllStationsFragment : Fragment(), RadioPlayerManager.Listener {
             val matchesSearch = RadioSearch.matches(radio, searchQuery)
             matchesSearch && when (activeFilter) {
                 R.id.filterNew -> RadioRepository.isRecentlyAdded(radio)
-                R.id.filterTurkey -> radio.isFromTurkey()
-                R.id.filterWorld -> !radio.isFromTurkey()
-                R.id.filterRock -> radio.matchesAny("rock", "metal", "alternative", "grunge")
+                R.id.filterTurkey -> StationClassifier.isFromTurkey(radio)
+                R.id.filterWorld -> !StationClassifier.isFromTurkey(radio)
+                R.id.filterRock -> StationClassifier.isRockOrMetal(radio)
                 R.id.filterRetro -> radio.matchesAny("80s", "80'", "80’", "1980", "90s", "90'", "90’", "1990", "oldies", "nostal")
                 R.id.filterJazz -> radio.matchesAny("jazz", "blues", "soul", "funk")
                 else -> true
@@ -126,14 +126,6 @@ class AllStationsFragment : Fragment(), RadioPlayerManager.Listener {
     private fun Radio.matchesAny(vararg terms: String): Boolean {
         val value = searchableText()
         return terms.any(value::contains)
-    }
-
-    private fun Radio.isFromTurkey(): Boolean {
-        val value = searchableText()
-        return value.contains("türkiye") || value.contains("turkey") ||
-            value.contains("türkçe") || value.contains("turkish") ||
-            website.lowercase(TURKISH_LOCALE).contains(".tr") ||
-            TURKISH_LOCATIONS.any(value::contains)
     }
 
     override fun onStart() {
@@ -180,12 +172,5 @@ class AllStationsFragment : Fragment(), RadioPlayerManager.Listener {
 
     companion object {
         private val TURKISH_LOCALE = Locale.forLanguageTag("tr-TR")
-        private val TURKISH_LOCATIONS = listOf(
-            "adana", "ankara", "antalya", "balıkesir", "bursa", "çanakkale",
-            "denizli", "diyarbakır", "edirne", "erzurum", "eskişehir", "gaziantep",
-            "gümüşhane", "hatay", "istanbul", "izmir", "kayseri", "kocaeli",
-            "konya", "malatya", "manisa", "mersin", "muğla", "ordu", "sakarya",
-            "samsun", "sivas", "tekirdağ", "trabzon", "şanlıurfa", "uşak", "zonguldak"
-        )
     }
 }

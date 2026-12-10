@@ -48,6 +48,16 @@ widget'ında internet radyosu oynatan Android uygulamasıdır.
 
 ## Zaten bulunan özellikler
 
+- Telefon ana radyo listelerindeki Türkiye, Dünya ve Rock/Metal filtreleri ortak
+  `StationClassifier` kullanır. Ülke ayrımı yayın dilinden değil çözümlenmiş
+  konumdan yapılır; tür filtresi web adresini taramaz.
+- TV Box sesli araması dış arama uygulaması başlatmaz. Mikrofon izniyle uygulama
+  içi Android konuşma tanıma servisini kullanır ve sonuçları doğrudan katalogda
+  arar.
+- Bayrak çözümlemesi tam ülke bölümlerini sırayla değerlendirir; çok ülkeli
+  konumlarda ekranda ilk yazılan ülkenin bayrağı kullanılır. Katalogdaki güncel
+  ülke ve bölgelerin ISO kodları `StationInfoLocalizer` içinde tutulur.
+
 - TV Box üst çubuğu RadiOnline uygulama logosu, arama, sesli arama, menü,
   ekolayzır ve çıkış denetimleri dar ekranlarda da birlikte sığacak yapıdadır.
 - Android Auto oynatma bilgisinde ülke bayrağı radyo adıyla aynı satırda kalır;

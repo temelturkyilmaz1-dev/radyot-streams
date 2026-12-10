@@ -1,5 +1,22 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — TV Box sesli arama, kategori ve bayrak düzeltmeleri
+
+- TV Box sesli araması dış arama/YouTube etkinliğine gönderen sonuç ekranından
+  çıkarıldı. Mikrofon izniyle çalışan uygulama içi `SpeechRecognizer`, tanınan
+  alternatifleri doğrudan radyo kataloğunda arar.
+- Telefonun iki liste yolu ortak `StationClassifier` sınıfına bağlandı. Türkiye
+  ve Dünya ayrımı artık yayın diline veya `.tr` uzantısına değil çözümlenmiş
+  ülkeye dayanır; Türkçe yayın yapan yabancı radyolar Dünya bölümünde kalır.
+- Rock/Metal filtresi web sitesi ve konum metnini taramaz; yalnız radyo adı ve
+  içerikteki birincil türün açık rock/metal olmasıyla eşleşir.
+- Bayrak çözümlemesi konum bölümlerini sırayla ve tam ülke adıyla eşleştirir.
+  `Japonya / Kanada` gibi çok ülkeli kayıtlarda görünen ilk ülke esas alınır.
+- Katalogda kullanılan fakat tabloda eksik olan 36 ülke/bölge ve yaygın İngilizce
+  ülke adları ISO bayrak kodlarıyla eklendi. Sınıflandırma ve bayrak davranışı
+  için birim testleri yazıldı.
+- APK/ZIP, sürüm, commit, push ve pull işlemi yapılmadı.
+
 ## 10 Aralık 2026 — Eksik beş radyo
 
 - KURadyo, Çınar FM 91.8, Defected Radio, BesteFM ve Ediz FM; resmî web
