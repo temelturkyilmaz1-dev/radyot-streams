@@ -1,5 +1,18 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — Kullanıcı logolarıyla 7 ek radyo
+
+- Kullanıcının sağladığı gerçek logolarla Evrensel FM 96.6, Radyo Antalya
+  FM 94, Radyo Moni, Radyo Maksat ve Radyo Zile eklendi.
+- UnutamamFM ile Radio Türk'ün doğrudan MP3 yayınları kendi istasyon
+  kimlikleriyle test edilip resmî logoları yerel kaynaklara alındı.
+- `radioturk.com.tr` kanalının katalogdaki `radyoturk.com.tr` adresli Radyo Türk
+  94.4 kaydından farklı olduğu doğrulandı; mükerrer oluşturulmadı.
+- KURadyo için bulunan aday akış testte "Türkü Radyo" kimliği döndürdüğü
+  için yanlış kanal eklenmedi.
+- Önceki yeni işaretleri kapatıldı; yalnızca bu 7 kayıt yeni bırakıldı.
+  Katalog toplamı 1761'den 1768'e yükseldi. Commit, push ve pull yapılmadı.
+
 ## 10 Aralık 2026 — Türkiye ağırlıklı 18 radyo
 
 - Kullanıcının verdiği liste mevcut katalogla karşılaştırıldı; daha
