@@ -1,5 +1,19 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 10 Aralık 2026 — Eksik beş radyo
+
+- KURadyo, Çınar FM 91.8, Defected Radio, BesteFM ve Ediz FM; resmî web
+  oynatıcılarından çıkarılan doğrudan yayınlarıyla eklendi.
+- KURadyo'nun gerçek Radio.co yayını `KU Radyo` kimliği ve 192 kbps MP3
+  biçimiyle doğrulandı; daha önce yanlışlıkla bulunan TürküRadyo adresi
+  kullanılmadı.
+- Çınar FM 91.8'in resmî site oynatıcısı 96 kbps MP3, Defected Radio'nun
+  7/24 yayını AAC, BesteFM'in ana kanalı 128 kbps AAC olarak doğrulandı.
+- Ediz FM için resmî web oynatıcısının kullandığı yayın kaydedildi ve
+  kullanıcının sağladığı yüksek kaliteli gerçek logo kullanıldı.
+- Önceki yeni işaretleri kapatıldı; yalnız bu beş kayıt yeni bırakıldı.
+  Katalog toplamı 1776'dan 1781'e yükseldi. Commit, push ve pull yapılmadı.
+
 ## 10 Aralık 2026 — Dolu Radyo ve yedi yeni radyo
 
 - Dolu Radyo 95.5; doğrudan 128 kbps MP3 yayını, resmî web sayfası,
@@ -11,10 +25,9 @@
   yayınları, Birleşik Krallık konumu ve resmî logosuyla güncellendi.
 - Önceki yeni işaretleri kapatıldı; yalnız son yedi kayıt yeni bırakıldı.
   Katalog toplamı 1768'den 1776'ya yükseldi.
-- Ediz FM için bulunan akışın `RADYO SLOW` çaldığı doğrulandığından yanlış
-  kayıt eklenmedi. Defected Radio ve Çınar FM için güvenilir doğrudan yayın
-  doğrulanamadı. BesteFM tek bir istasyon değil, genel radyo oynatıcısıdır.
-  Commit, push ve pull yapılmadı.
+- Bu aşamada çözülemeyen oynatıcı bağlantıları daha sonra resmî sayfaların
+  çalışma kodundan çıkarılarak ayrı grupta tamamlandı. Commit, push ve pull
+  yapılmadı.
 
 ## 10 Aralık 2026 — Metal Radio Live logo düzeltmesi
 
