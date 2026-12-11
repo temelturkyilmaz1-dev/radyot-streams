@@ -26,4 +26,20 @@ object RadioSearch {
         )
         return words.all(searchable::contains)
     }
+
+    /** Tam ad ve ad başlangıcı TV aramasında daima ilk sırada görünür. */
+    fun score(radio: Radio, query: String): Int {
+        if (!matches(radio, query)) return 0
+        val normalizedQuery = normalize(query)
+        val normalizedName = normalize(radio.name)
+        val nameWords = normalizedName.split(' ')
+        return when {
+            normalizedName == normalizedQuery -> 1000
+            normalizedName.startsWith("$normalizedQuery ") -> 900
+            nameWords.any { it == normalizedQuery } -> 850
+            nameWords.any { it.startsWith(normalizedQuery) } -> 800
+            normalizedName.contains(normalizedQuery) -> 700
+            else -> 100
+        }
+    }
 }

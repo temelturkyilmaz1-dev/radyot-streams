@@ -8,6 +8,7 @@ import android.graphics.Paint
 import android.graphics.Shader
 import android.util.AttributeSet
 import android.view.MotionEvent
+import android.view.KeyEvent
 import androidx.appcompat.widget.AppCompatSeekBar
 
 class VerticalSeekBar @JvmOverloads constructor(
@@ -88,5 +89,22 @@ class VerticalSeekBar @JvmOverloads constructor(
         progress = (fraction * max).toInt()
         invalidate()
         return true
+    }
+
+    override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
+        if (!isEnabled) return false
+        return when (keyCode) {
+            KeyEvent.KEYCODE_DPAD_UP ->
+                super.onKeyDown(KeyEvent.KEYCODE_DPAD_RIGHT, event)
+            KeyEvent.KEYCODE_DPAD_DOWN ->
+                super.onKeyDown(KeyEvent.KEYCODE_DPAD_LEFT, event)
+            KeyEvent.KEYCODE_DPAD_LEFT -> {
+                focusSearch(FOCUS_LEFT)?.requestFocus() == true
+            }
+            KeyEvent.KEYCODE_DPAD_RIGHT -> {
+                focusSearch(FOCUS_RIGHT)?.requestFocus() == true
+            }
+            else -> super.onKeyDown(keyCode, event)
+        }
     }
 }

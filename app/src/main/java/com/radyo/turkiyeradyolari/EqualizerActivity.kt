@@ -99,6 +99,7 @@ class EqualizerActivity : AppCompatActivity() {
 
     private fun buildBands() {
         container.removeAllViews()
+        val bandControls = mutableListOf<VerticalSeekBar>()
         val eq = EqualizerManager.getOrCreate(this, session) ?: return showUnsupported()
         val range = runCatching { eq.bandLevelRange }.getOrNull() ?: return showUnsupported()
         val bandCount = runCatching { eq.numberOfBands.toInt() }.getOrDefault(0)
@@ -116,6 +117,9 @@ class EqualizerActivity : AppCompatActivity() {
                 gravity = Gravity.CENTER
             }
             val seek = VerticalSeekBar(this).apply {
+                id = android.view.View.generateViewId()
+                isFocusable = true
+                isFocusableInTouchMode = true
                 max = (range[1] - range[0]).toInt()
                 progress = (saved - range[0]).toInt()
                 isEnabled = AppPreferences.equalizerEnabled(this@EqualizerActivity)
@@ -134,6 +138,7 @@ class EqualizerActivity : AppCompatActivity() {
                     override fun onStopTrackingTouch(bar: SeekBar?) = Unit
                 })
             }
+            bandControls += seek
             val frequencyLabel = TextView(this).apply {
                 text = frequencyLabel(frequency)
                 textSize = 12f
@@ -147,6 +152,10 @@ class EqualizerActivity : AppCompatActivity() {
                 addView(seek, LinearLayout.LayoutParams(dp(44), dp(132)))
                 addView(frequencyLabel, LinearLayout.LayoutParams(dp(54), dp(24)))
             })
+        }
+        bandControls.forEachIndexed { index, seek ->
+            seek.nextFocusLeftId = bandControls.getOrNull(index - 1)?.id ?: seek.id
+            seek.nextFocusRightId = bandControls.getOrNull(index + 1)?.id ?: seek.id
         }
     }
 

@@ -332,7 +332,15 @@ class TvMainActivity : AppCompatActivity(), RadioPlayerManager.Listener {
             showAll()
             return
         }
-        val matches = allStations.filter { radio -> RadioSearch.matches(radio, query) }
+        val matches = allStations
+            .mapNotNull { radio ->
+                RadioSearch.score(radio, query).takeIf { it > 0 }?.let { radio to it }
+            }
+            .sortedWith(
+                compareByDescending<Pair<Radio, Int>> { it.second }
+                    .thenBy { RadioSearch.normalize(it.first.name) }
+            )
+            .map { it.first }
         if (matches.isEmpty()) {
             Toast.makeText(this, "\"$query\" için radyo bulunamadı", Toast.LENGTH_SHORT).show()
             return
@@ -343,6 +351,7 @@ class TvMainActivity : AppCompatActivity(), RadioPlayerManager.Listener {
         updateSectionSelection(search = true)
         showSelectedWithoutStarting()
         focusFirstResult()
+        Toast.makeText(this, "${matches.size} radyo bulundu", Toast.LENGTH_SHORT).show()
     }
 
     /**

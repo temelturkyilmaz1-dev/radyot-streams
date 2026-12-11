@@ -1,5 +1,14 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 11 Aralık 2026 — TV Box katalog, arama ve ekolayzır kumandası
+
+- Eş zamanlı Cloudflare katalog isteğinde TV ekranının yenileme geri çağrısını
+  kaybetmesi giderildi; aynı isteği bekleyen tüm ekranlar sonuçlandırılıyor.
+- TV yazılı araması tam radyo adı, ad başlangıcı ve ad içi eşleşmeleri
+  bilgi alanı eşleşmelerinden önce sıralıyor ve sonuç sayısını gösteriyor.
+- Dikey ekolayzır bantları kumandada yukarı/aşağı ile ayarlanıyor;
+  sol/sağ ile bantlar arasında odak geçişi yapılıyor.
+
 ## 11 Aralık 2026 — Halkın Sesi Radyo yayını
 
 - Halkın Sesi Radyo'nun aralıklı `502` veren eski yayın adresi, resmî

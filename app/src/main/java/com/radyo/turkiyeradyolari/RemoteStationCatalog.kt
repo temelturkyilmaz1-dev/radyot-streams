@@ -27,12 +27,13 @@ object RemoteStationCatalog {
     private val mainHandler = Handler(Looper.getMainLooper())
     private val cacheLock = Any()
     private val refreshLock = Any()
+    private val refreshCallbacks = mutableListOf<() -> Unit>()
     @Volatile private var cacheLoaded = false
     @Volatile private var refreshInFlight = false
 
     fun loadCached(context: Context) {
         synchronized(cacheLock) {
-            if (cacheLoaded) return
+            if (cacheLoaded && RadioRepository.radios.size > 1) return
             val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
             val cached = prefs.getString(KEY_JSON, null)
             // Keep the last validated catalog available offline until a newer
@@ -46,6 +47,7 @@ object RemoteStationCatalog {
 
     fun refresh(context: Context, onApplied: (() -> Unit)? = null) {
         synchronized(refreshLock) {
+            onApplied?.let(refreshCallbacks::add)
             if (refreshInFlight) return
             refreshInFlight = true
         }
@@ -58,39 +60,43 @@ object RemoteStationCatalog {
 
         client.newCall(request).enqueue(object : Callback {
             override fun onFailure(call: Call, e: IOException) {
-                refreshInFlight = false
+                finishRefresh()
             }
 
             override fun onResponse(call: Call, response: Response) {
                 response.use {
                     if (!it.isSuccessful) {
-                        refreshInFlight = false
+                        finishRefresh()
                         return
                     }
                     val raw = it.body?.string()?.takeIf(String::isNotBlank) ?: run {
-                        refreshInFlight = false
+                        finishRefresh()
                         return
                     }
                     val prefs = appContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-                    if (prefs.getString(KEY_JSON, null) == raw) {
-                        prefs.edit().putLong(KEY_UPDATED_AT, System.currentTimeMillis()).apply()
-                        refreshInFlight = false
-                        return
-                    }
                     mainHandler.post {
                         try {
-                            if (!RadioRepository.applyRemoteCatalog(raw)) return@post
-                            prefs.edit()
-                                .putString(KEY_JSON, raw)
-                                .putLong(KEY_UPDATED_AT, System.currentTimeMillis())
-                                .apply()
-                            onApplied?.invoke()
+                            if (RadioRepository.applyRemoteCatalog(raw)) {
+                                prefs.edit()
+                                    .putString(KEY_JSON, raw)
+                                    .putLong(KEY_UPDATED_AT, System.currentTimeMillis())
+                                    .apply()
+                            }
                         } finally {
-                            refreshInFlight = false
+                            finishRefresh()
                         }
                     }
                 }
             }
         })
+    }
+
+    private fun finishRefresh() {
+        val callbacks = synchronized(refreshLock) {
+            refreshInFlight = false
+            refreshCallbacks.toList().also { refreshCallbacks.clear() }
+        }
+        if (callbacks.isEmpty()) return
+        mainHandler.post { callbacks.forEach { callback -> runCatching(callback) } }
     }
 }
