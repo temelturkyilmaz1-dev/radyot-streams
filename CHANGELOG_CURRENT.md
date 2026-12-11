@@ -1,5 +1,11 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 11 Aralık 2026 — Halkın Sesi Radyo yayını
+
+- Halkın Sesi Radyo'nun aralıklı `502` veren eski yayın adresi, resmî
+  sitedeki `yayin.tr` oynatıcı yapılandırmasından doğrulanan
+  `https://halkinsesi.netradyo.tr/stream` 320 kbps MP3 yayınıyla değiştirildi.
+
 ## 10 Aralık 2026 — TV Box sesli arama, kategori ve bayrak düzeltmeleri
 
 - TV Box sesli araması dış arama/YouTube etkinliğine gönderen sonuç ekranından
