@@ -1,5 +1,14 @@
 # Henüz paketlenmemiş değişiklikler
 
+## 15 Aralık 2026 — Altı yeni radyo
+
+- Kalbe Dokunan Şarkılar, Radyo Mola 94.0, Radyo 5 96.3, Yurd FM 90.7,
+  Mosaïque FM ve VeRadyo 90.0; çalışan doğrudan yayınları, resmî siteleri, resmî logoları,
+  frekans ve konum bilgileriyle eklendi.
+- Dört son yayın sunucu kimlikleriyle doğrulandı; Yeni Eklenenler grubu yalnız
+  bu altı kaydı içeriyor. Katalog toplamı 1781'den 1787'ye yükseldi.
+- Sürüm değiştirilmedi; ZIP, commit, push veya pull yapılmadı.
+
 ## 11 Aralık 2026 — TV Box katalog, arama ve ekolayzır kumandası
 
 - Eş zamanlı Cloudflare katalog isteğinde TV ekranının yenileme geri çağrısını
@@ -763,3 +772,10 @@ Son kaynak paketi: RadiOnline_1.6.5.28_2026-10-25.zip (`versionCode 69`)
   mükerrer kimlik veya yayın adresi oluşmadı.
 - ESDES Radio logo erişimi reddedildiği, Kool 97 FM yayını 401 döndürdüğü için
   hatalı kayıt oluşturmamak adına bu gruba alınmadı.
+# 15 Aralık 2026 — Kalbe Dokunan Şarkılar
+
+- Kalbe Dokunan Şarkılar; resmî siteden doğrulanan 128 kbps MP3 yayın,
+  resmî kare logo, Fatih/İstanbul konumu ve içerik bilgileriyle eklendi.
+- Önceki beş yeni işareti kapatıldı; yalnız bu kayıt `newlyAdded: true` bırakıldı.
+  Katalog toplamı 1782 oldu. Commit, push ve pull yapılmadı.
+
