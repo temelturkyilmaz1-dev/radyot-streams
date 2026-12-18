@@ -10,6 +10,7 @@ from pathlib import Path
 
 CATALOG = Path("stations.json")
 OUTPUT = Path("health.json")
+EVENTS_OUTPUT = Path("health-events.json")
 TIMEOUT_SECONDS = 12
 READ_BYTES = 16_384
 USER_AGENT = "RadyoT-HealthCheck/1.0"
@@ -93,6 +94,7 @@ def main():
             checked.setdefault(station["id"], {})[index] = future.result()
 
     station_health = {}
+    status_events = []
     online = 0
     for station in catalog["stations"]:
         results_by_index = checked.get(station["id"], {})
@@ -111,6 +113,23 @@ def main():
             "urls": results,
         }
 
+        previous_status = previous.get(station["id"], {}).get("status")
+        current_status = station_health[station["id"]]["status"]
+        if previous_status == "offline" and current_status == "online":
+            status_events.append({
+                "at": utc_now(),
+                "stationId": station["id"],
+                "name": station["name"],
+                "type": "recovered",
+            })
+        elif previous_status in {"online", "warning"} and current_status == "offline":
+            status_events.append({
+                "at": utc_now(),
+                "stationId": station["id"],
+                "name": station["name"],
+                "type": "offline",
+            })
+
     total = len(station_health)
     output = {
         "schemaVersion": 1,
@@ -119,6 +138,28 @@ def main():
         "stations": station_health,
     }
     OUTPUT.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    event_log = []
+    if EVENTS_OUTPUT.exists():
+        try:
+            loaded = json.loads(EVENTS_OUTPUT.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                event_log = loaded
+        except (OSError, ValueError):
+            pass
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=35)
+    retained = []
+    for event in event_log + status_events:
+        try:
+            event_time = dt.datetime.fromisoformat(event["at"].replace("Z", "+00:00"))
+        except (KeyError, TypeError, ValueError):
+            continue
+        if event_time >= cutoff:
+            retained.append(event)
+    EVENTS_OUTPUT.write_text(
+        json.dumps(retained, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
 
 if __name__ == "__main__":

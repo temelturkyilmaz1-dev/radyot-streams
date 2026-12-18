@@ -92,6 +92,13 @@ widget'ında internet radyosu oynatan Android uygulamasıdır.
 
 ## GitHub katalog ve sağlık sistemi
 
+- GitHub Actions yayınları 20 dakikada bir denetler. Bir radyo ancak üç
+  ardışık kontrolde açılamazsa `offline` sayılır; yayın kesilme ve düzelme
+  hareketleri `health-events.json` içinde 35 gün saklanır.
+- Uygulamadan bağımsız günlük e-posta raporu 08.00 Türkiye saatinde
+  halen yayını olmayan radyoları ve son 24 saatte yeniden çalışanları gönderir.
+  SMTP bilgileri GitHub Secrets içinde tutulur; kaynak dosyalara parola yazılmaz.
+
 17 Kasım 2026 itibarıyla katalog toplamı 1569'dur. Son gruptaki 15 istasyon
 
 `newlyAdded: true`; önceki işaretler kapalıdır. VisiOnAir Radio zaten katalogda

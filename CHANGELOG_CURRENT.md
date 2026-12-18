@@ -1,5 +1,11 @@
 # Henüz paketlenmemiş değişiklikler
 
+- GitHub yayın sağlığı kontrolü 20 dakikada bir çalışacak şekilde
+  ayarlandı. Üç ardışık kontrolde yayını kesilen ve yeniden düzelen
+  radyolar 35 günlük hareket kaydında tutuluyor.
+- Her gün 08.00 Türkiye saatinde, halen yayını olmayanlar ile son 24 saatte
+  yeniden çalışanları içeren uygulamadan bağımsız e-posta raporu eklendi.
+
 ## 15 Aralık 2026 — Altı yeni radyo
 
 - Kalbe Dokunan Şarkılar, Radyo Mola 94.0, Radyo 5 96.3, Yurd FM 90.7,

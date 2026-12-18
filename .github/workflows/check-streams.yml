@@ -3,7 +3,7 @@ name: Radyo yayınlarını kontrol et
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/20 * * * *"
 
 permissions:
   contents: write
@@ -30,12 +30,12 @@ jobs:
 
       - name: Sonuç değiştiyse kaydet
         run: |
-          if git diff --quiet -- health.json; then
+          if git diff --quiet -- health.json health-events.json; then
             echo "Sağlık sonucu değişmedi."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add health.json
+          git add health.json health-events.json
           git commit -m "Yayın sağlık sonuçlarını güncelle"
           git push
