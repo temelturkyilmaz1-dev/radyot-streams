@@ -182,6 +182,14 @@ Tekirdağ Armoni FM.
 Hatay Akdeniz FM, Adana Akdeniz FM 105.7 ile; Tekirdağ Armoni FM, Afyon Armoni FM
 ile karıştırılmamalıdır. Eşlemeler tam ada bağlıdır.
 
+## Yayın sağlığı raporu
+
+- GitHub Actions yayınları 20 dakikada bir kontrol eder.
+- Üç ardışık başarısızlık sonrası radyo `offline` sayılır.
+- Kullanıcıya e-posta veya uygulama bildirimi gönderilmez.
+- Son durum, depo ana sayfasındaki `GUNLUK_YAYIN_RAPORU.md` dosyasında tutulur;
+  dosya mevcut offline radyoları ve son 24 saatte düzelenleri gösterir.
+
 ## Bilinen mimari eksik
 
 Kalıcı bir `stationId` henüz yoktur. Favoriler ve bazı bağlantılar radyo adını

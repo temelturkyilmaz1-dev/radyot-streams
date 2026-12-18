@@ -7,10 +7,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 CATALOG = Path("stations.json")
 OUTPUT = Path("health.json")
 EVENTS_OUTPUT = Path("health-events.json")
+REPORT_OUTPUT = Path("GUNLUK_YAYIN_RAPORU.md")
+ISTANBUL = ZoneInfo("Europe/Istanbul")
 TIMEOUT_SECONDS = 12
 READ_BYTES = 16_384
 USER_AGENT = "RadyoT-HealthCheck/1.0"
@@ -69,6 +72,57 @@ def check_url(url):
     except Exception as exc:
         result["error"] = f"{type(exc).__name__}: {exc}"[:300]
     return result
+
+
+def parse_event_time(value):
+    try:
+        return dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError):
+        return dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+
+
+def write_report(station_health, event_log):
+    now = dt.datetime.now(dt.timezone.utc)
+    since = now - dt.timedelta(hours=24)
+    offline = sorted(
+        (item for item in station_health.values() if item.get("status") == "offline"),
+        key=lambda item: item.get("name", "").casefold(),
+    )
+    recovered = sorted(
+        (
+            item for item in event_log
+            if item.get("type") == "recovered"
+            and parse_event_time(item.get("at")) >= since
+        ),
+        key=lambda item: item.get("name", "").casefold(),
+    )
+
+    local_time = now.astimezone(ISTANBUL).strftime("%d.%m.%Y %H:%M")
+    lines = [
+        "# RadiOnline günlük yayın raporu",
+        "",
+        f"Son güncelleme: **{local_time} (Türkiye saati)**",
+        "",
+        "Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık "
+        "kontrolde başarısız olursa aşağıdaki listeye girer.",
+        "",
+        f"## Şu anda yayını olmayanlar ({len(offline)})",
+        "",
+    ]
+    lines.extend((f"- {item.get('name', 'Bilinmeyen radyo')}" for item in offline))
+    if not offline:
+        lines.append("- Yok")
+
+    lines.extend([
+        "",
+        f"## Son 24 saatte yeniden çalışmaya başlayanlar ({len(recovered)})",
+        "",
+    ])
+    lines.extend((f"- {item.get('name', 'Bilinmeyen radyo')}" for item in recovered))
+    if not recovered:
+        lines.append("- Yok")
+    lines.append("")
+    REPORT_OUTPUT.write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
@@ -160,6 +214,7 @@ def main():
         json.dumps(retained, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    write_report(station_health, retained)
 
 
 if __name__ == "__main__":

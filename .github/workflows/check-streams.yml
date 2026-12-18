@@ -30,12 +30,12 @@ jobs:
 
       - name: Sonuç değiştiyse kaydet
         run: |
-          if git diff --quiet -- health.json health-events.json; then
+          if git diff --quiet -- health.json health-events.json GUNLUK_YAYIN_RAPORU.md; then
             echo "Sağlık sonucu değişmedi."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add health.json health-events.json
+          git add health.json health-events.json GUNLUK_YAYIN_RAPORU.md
           git commit -m "Yayın sağlık sonuçlarını güncelle"
           git push

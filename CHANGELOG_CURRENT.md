@@ -785,3 +785,11 @@ Son kaynak paketi: RadiOnline_1.6.5.28_2026-10-25.zip (`versionCode 69`)
 - Önceki beş yeni işareti kapatıldı; yalnız bu kayıt `newlyAdded: true` bırakıldı.
   Katalog toplamı 1782 oldu. Commit, push ve pull yapılmadı.
 
+# 19 Aralık 2026 — Sessiz yayın sağlık raporu
+
+- Yayınların otomatik kontrol aralığı 20 dakika olarak korundu.
+- E-posta raporu ve e-posta için eklenen iş akışı kaldırıldı.
+- `GUNLUK_YAYIN_RAPORU.md`; şu anda çalışmayan radyoları ve son 24 saatte
+  yeniden çalışmaya başlayanları otomatik gösterecek şekilde eklendi.
+- Uygulamaya, telefona veya e-postaya bildirim gönderilmez.
+
