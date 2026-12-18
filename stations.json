@@ -9179,9 +9179,10 @@
       "name": "Radyo Piryolu",
       "enabled": true,
       "urls": [
-        "http://radyopiryolu.canliyayinda.com:8165/;stream/1"
+        "https://radyopiryolu.netradyo.tr/stream"
       ],
-      "content": "Karma müzik ve canlı radyo yayını",
+      "website": "http://www.radyopiryolu.com/radyo-dinle/",
+      "content": "Halk Müziği ve Özgün Müzik",
       "location": "Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/radyo_piryolu.webp",
       "newlyAdded": false
