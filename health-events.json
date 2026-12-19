@@ -28,5 +28,65 @@
     "stationId": "qmusic-be",
     "name": "Qmusic BE",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "offline"
   }
 ]
