@@ -142,5 +142,17 @@
     "stationId": "radyo-bilim",
     "name": "Radyo Bilim",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T22:33:48Z",
+    "stationId": "dj-international-italy",
+    "name": "DJ International",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T22:33:48Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "offline"
   }
 ]

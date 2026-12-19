@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **19.12.2026 22:30 (Türkiye saati)**
+Son güncelleme: **20.12.2026 01:33 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (120)
+## Şu anda yayını olmayanlar (122)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -17,6 +17,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Cadena Roja
 - Dada Radyo
 - dinamo.fm legacy
+- DJ International
 - Easyland
 - Epic Piano - Christmas Piano
 - Epic Piano - Great Concerts
@@ -69,6 +70,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
+- Radyo Horoz 105.0
 - Radyo İLEF
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
