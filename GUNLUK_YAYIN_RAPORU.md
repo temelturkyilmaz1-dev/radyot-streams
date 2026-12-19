@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **19.12.2026 18:58 (Türkiye saati)**
+Son güncelleme: **19.12.2026 22:30 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (125)
+## Şu anda yayını olmayanlar (120)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -30,7 +30,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Karaman Çağdaş FM 101.0
-- Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
 - La Suprema 96.1
@@ -41,7 +40,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
-- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -56,7 +54,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Harmonie
 - Radio Huanta 2000
 - Radio Koyeba 104.9
-- Radio Mix
 - Radio Nuevitas 103.5
 - Radio Onda Rossa
 - Radio PIK 100 FM
@@ -69,14 +66,12 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo 2000
 - Radyo Aktif FM Kütahya
 - Radyo Anadolu
-- Radyo Bilim
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
 - Radyo İLEF
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
-- Radyo Mars
 - Radyo Slow Time
 - Radyo Soma FM
 - Real FM 97.8
@@ -132,8 +127,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (9)
+## Son 24 saatte yeniden çalışmaya başlayanlar (14)
 
+- Karma Türk 90.0
+- Müzik Habercisi
 - Qmusic 90's & 00's
 - Qmusic BE
 - QMUSIC NEDERLAND AAC HIGH
@@ -141,5 +138,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
+- Radio Mix
+- Radyo Bilim
+- Radyo Mars
 - Radyo Piryolu
 - Yaren FM

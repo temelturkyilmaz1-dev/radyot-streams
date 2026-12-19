@@ -112,5 +112,35 @@
     "stationId": "new_serhat_fm",
     "name": "Serhat FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "recovered"
   }
 ]
