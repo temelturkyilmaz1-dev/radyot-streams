@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radyo-piryolu",
+    "name": "Radyo Piryolu",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "qmusic-be",
+    "name": "Qmusic BE",
+    "type": "recovered"
+  }
+]
