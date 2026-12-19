@@ -100,5 +100,17 @@
     "stationId": "super45-fm-chile",
     "name": "Super 45 FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-19T15:58:37Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T15:58:37Z",
+    "stationId": "new_serhat_fm",
+    "name": "Serhat FM",
+    "type": "offline"
   }
 ]

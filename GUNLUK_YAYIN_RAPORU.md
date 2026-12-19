@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **19.12.2026 14:18 (Türkiye saati)**
+Son güncelleme: **19.12.2026 18:58 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (123)
+## Şu anda yayını olmayanlar (125)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -41,6 +41,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
+- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -88,6 +89,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Rádio Botaréu
 - SBS PopAsia
 - SBS Radio 4
+- Serhat FM
 - Slow Türk
 - SomaFM Beat Blender
 - SomaFM Black Rock FM
