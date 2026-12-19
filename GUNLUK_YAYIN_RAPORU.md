@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **19.12.2026 08:46 (Türkiye saati)**
+Son güncelleme: **19.12.2026 14:18 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -117,6 +117,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - SomaFM The Trip
 - SomaFM Underground 80s
 - SomaFM Vaporwaves
+- Super 45 FM
 - Tele Radio Stereo
 - Trakya FM
 - TRD 1 Ekstra
@@ -126,11 +127,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - TRD 4 Halk
 - TRT Radyo 1
 - UnutamamFM
-- Yaren FM
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (8)
+## Son 24 saatte yeniden çalışmaya başlayanlar (9)
 
 - Qmusic 90's & 00's
 - Qmusic BE
@@ -140,3 +140,4 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
 - Radyo Piryolu
+- Yaren FM

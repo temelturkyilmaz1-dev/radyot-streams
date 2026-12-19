@@ -88,5 +88,17 @@
     "stationId": "radyo-bilim",
     "name": "Radyo Bilim",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-19T11:18:44Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T11:18:44Z",
+    "stationId": "super45-fm-chile",
+    "name": "Super 45 FM",
+    "type": "offline"
   }
 ]
