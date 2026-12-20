@@ -1,11 +1,47 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **20.12.2026 20:59 (Türkiye saati)**
+Son güncelleme: **21.12.2026 00:00 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (132)
+## Şu anda yayını olmayanlar (166)
 
+- 0N Blues
+- 0N Christmas
+- 0N Deutsch Pop
+- 0N Deutsch Rap
+- 0N Deutsch Rock
+- 0N Disco
+- 0N Electro
+- 0N Evergreens
+- 0N Gay
+- 0N Gold
+- 0N Gothic
+- 0N Greatest Hits
+- 0N Heavy Metal
+- 0N Hot
+- 0N House
+- 0N Indie
+- 0N Jukebox
+- 0N K-Pop
+- 0N Klassik
+- 0N Latin
+- 0N Lounge
+- 0N Love
+- 0N Movies
+- 0N New Wave
+- 0N Party
+- 0N Radio
+- 0N Reggae
+- 0N Schlager
+- 0N Schlager Gold
+- 0N Schlager Kult
+- 0N Soft Pop
+- 0N Soft Rock
+- 0N Techno
+- 0N Top 40
+- 0N Volksmusik
+- 0N Weihnachten
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
@@ -73,7 +109,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo 2000
 - Radyo Aktif FM Kütahya
 - Radyo Anadolu
-- Radyo Bilim
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
@@ -81,7 +116,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo İLEF
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
-- Radyo Mars
 - Radyo Slow Time
 - Radyo Soma FM
 - Real FM 97.8
@@ -139,10 +173,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (14)
+## Son 24 saatte yeniden çalışmaya başlayanlar (11)
 
-- Karma Türk 90.0
-- Müzik Habercisi
 - Power Earth
 - Power Pop
 - Power Salsa
@@ -152,6 +184,5 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Stoner Rock
 - RADIO BOB! Summer Rock Hits
 - RADIO BOB! Symphonic Metal
-- Radio Mix
 - Radyo Bilim
 - Radyo Mars
