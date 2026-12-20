@@ -154,5 +154,77 @@
     "stationId": "radyo-horoz-105",
     "name": "Radyo Horoz 105.0",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "tropicana-bogota",
+    "name": "Tropicana Bogotá",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-pop",
+    "name": "Power Pop",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "powerturk-dans",
+    "name": "PowerTürk Dans",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-southernrock",
+    "name": "RADIO BOB! Southern Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-stonerrock",
+    "name": "RADIO BOB! Stoner Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-earth",
+    "name": "Power Earth",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-turk-rap",
+    "name": "PowerTürk Rap",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-salsa",
+    "name": "Power Salsa",
+    "type": "offline"
   }
 ]
