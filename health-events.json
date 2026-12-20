@@ -226,5 +226,59 @@
     "stationId": "power-salsa",
     "name": "Power Salsa",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "baba-radyo",
+    "name": "Baba Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "best-fm",
+    "name": "Best FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-southernrock",
+    "name": "RADIO BOB! Southern Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-stonerrock",
+    "name": "RADIO BOB! Stoner Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "offline"
   }
 ]

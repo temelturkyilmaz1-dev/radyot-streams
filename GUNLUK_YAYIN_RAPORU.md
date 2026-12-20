@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **20.12.2026 04:27 (Türkiye saati)**
+Son güncelleme: **20.12.2026 10:05 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (134)
+## Şu anda yayını olmayanlar (137)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -14,6 +14,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Andromeda FM
 - Arazaman
 - Asosye 99.7 FM
+- Baba Radyo
+- Best FM
 - Cadena Roja
 - Dada Radyo
 - dinamo.fm legacy
@@ -31,6 +33,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Karaman Çağdaş FM 101.0
+- Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
 - La Suprema 96.1
@@ -55,9 +58,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - PowerTürk Rap
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Southern Rock
-- RADIO BOB! Stoner Rock
-- RADIO BOB! Summer Rock Hits
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
@@ -66,6 +66,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Harmonie
 - Radio Huanta 2000
 - Radio Koyeba 104.9
+- Radio Mix
 - Radio Nuevitas 103.5
 - Radio Onda Rossa
 - Radio PIK 100 FM
@@ -78,6 +79,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo 2000
 - Radyo Aktif FM Kütahya
 - Radyo Anadolu
+- Radyo Bilim
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
@@ -85,6 +87,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo İLEF
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
+- Radyo Mars
 - Radyo Slow Time
 - Radyo Soma FM
 - Real FM 97.8
@@ -141,16 +144,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (12)
+## Son 24 saatte yeniden çalışmaya başlayanlar (9)
 
 - Karma Türk 90.0
 - Müzik Habercisi
-- Qmusic 90's & 00's
-- QMUSIC NEDERLAND AAC HIGH
+- RADIO BOB! Southern Rock
+- RADIO BOB! Stoner Rock
 - RADIO BOB! Summer Rock Hits
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio Mix
 - Radyo Bilim
 - Radyo Mars
