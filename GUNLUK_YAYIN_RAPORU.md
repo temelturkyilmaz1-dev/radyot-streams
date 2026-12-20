@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **20.12.2026 10:05 (Türkiye saati)**
+Son güncelleme: **20.12.2026 16:27 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -58,7 +58,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - PowerTürk Rap
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
 - Radio Corazón
@@ -140,6 +139,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - TRD 4 Halk
 - Tropicana Bogotá
 - TRT Radyo 1
+- Tukker FM
 - UnutamamFM
 - Zenland
 - Çınar FM 91.8
@@ -151,7 +151,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Southern Rock
 - RADIO BOB! Stoner Rock
 - RADIO BOB! Summer Rock Hits
+- RADIO BOB! Symphonic Metal
 - Radio Mix
 - Radyo Bilim
 - Radyo Mars
-- Yaren FM

@@ -280,5 +280,17 @@
     "stationId": "radyo-bilim",
     "name": "Radyo Bilim",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-20T13:27:18Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T13:27:18Z",
+    "stationId": "tukker-fm",
+    "name": "Tukker FM",
+    "type": "offline"
   }
 ]
