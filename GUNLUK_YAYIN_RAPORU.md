@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **20.12.2026 16:27 (Türkiye saati)**
+Son güncelleme: **20.12.2026 20:59 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (137)
+## Şu anda yayını olmayanlar (132)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -50,12 +50,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Number1 Türk Rap
 - Number1 Türk Slow
 - Polis Radyosu
-- Power Earth
 - Power FM
-- Power Pop
-- Power Salsa
-- PowerTürk Dans
-- PowerTürk Rap
 - Q107 Toronto
 - Radar Lisboa 97.8
 - RADIO BOB! Women Of Rock
@@ -144,10 +139,15 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (9)
+## Son 24 saatte yeniden çalışmaya başlayanlar (14)
 
 - Karma Türk 90.0
 - Müzik Habercisi
+- Power Earth
+- Power Pop
+- Power Salsa
+- PowerTürk Dans
+- PowerTürk Rap
 - RADIO BOB! Southern Rock
 - RADIO BOB! Stoner Rock
 - RADIO BOB! Summer Rock Hits

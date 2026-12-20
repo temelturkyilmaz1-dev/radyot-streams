@@ -292,5 +292,35 @@
     "stationId": "tukker-fm",
     "name": "Tukker FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-pop",
+    "name": "Power Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "powerturk-dans",
+    "name": "PowerTürk Dans",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-earth",
+    "name": "Power Earth",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-turk-rap",
+    "name": "PowerTürk Rap",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-salsa",
+    "name": "Power Salsa",
+    "type": "recovered"
   }
 ]
