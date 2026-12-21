@@ -592,5 +592,251 @@
     "stationId": "radio-boofi-classic",
     "name": "Radio Boofi Classic",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_0n_disco",
+    "name": "0N Disco",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_0n_indie",
+    "name": "0N Indie",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_1a_classic_rock",
+    "name": "1A Classic Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_1a_rock",
+    "name": "1A Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "rock-the-bones-extreme",
+    "name": "Rock The Bones Extreme",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-radio",
+    "name": "0N Radio",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-blues",
+    "name": "0N Blues",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-christmas",
+    "name": "0N Christmas",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-classicrock",
+    "name": "0N Classic Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschpop",
+    "name": "0N Deutsch Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschrap",
+    "name": "0N Deutsch Rap",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschrock",
+    "name": "0N Deutsch Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-electro",
+    "name": "0N Electro",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-evergreens",
+    "name": "0N Evergreens",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gay",
+    "name": "0N Gay",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gold",
+    "name": "0N Gold",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gothic",
+    "name": "0N Gothic",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-greatesthits",
+    "name": "0N Greatest Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-heavymetal",
+    "name": "0N Heavy Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-hot",
+    "name": "0N Hot",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-house",
+    "name": "0N House",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-jukebox",
+    "name": "0N Jukebox",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-klassik",
+    "name": "0N Klassik",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-kpop",
+    "name": "0N K-Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-latin",
+    "name": "0N Latin",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-lounge",
+    "name": "0N Lounge",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-love",
+    "name": "0N Love",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-movies",
+    "name": "0N Movies",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-newwave",
+    "name": "0N New Wave",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-party",
+    "name": "0N Party",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-reggae",
+    "name": "0N Reggae",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-rock",
+    "name": "0N Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlager",
+    "name": "0N Schlager",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlagergold",
+    "name": "0N Schlager Gold",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlagerkult",
+    "name": "0N Schlager Kult",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-softpop",
+    "name": "0N Soft Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-softrock",
+    "name": "0N Soft Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-techno",
+    "name": "0N Techno",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-top40",
+    "name": "0N Top 40",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-volksmusik",
+    "name": "0N Volksmusik",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-weihnachten",
+    "name": "0N Weihnachten",
+    "type": "recovered"
   }
 ]

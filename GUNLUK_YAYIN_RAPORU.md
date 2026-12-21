@@ -1,51 +1,11 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **21.12.2026 03:09 (Türkiye saati)**
+Son güncelleme: **21.12.2026 08:48 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (169)
+## Şu anda yayını olmayanlar (130)
 
-- 0N Blues
-- 0N Christmas
-- 0N Classic Rock
-- 0N Deutsch Pop
-- 0N Deutsch Rap
-- 0N Deutsch Rock
-- 0N Disco
-- 0N Electro
-- 0N Evergreens
-- 0N Gay
-- 0N Gold
-- 0N Gothic
-- 0N Greatest Hits
-- 0N Heavy Metal
-- 0N Hot
-- 0N House
-- 0N Indie
-- 0N Jukebox
-- 0N K-Pop
-- 0N Klassik
-- 0N Latin
-- 0N Lounge
-- 0N Love
-- 0N Movies
-- 0N New Wave
-- 0N Party
-- 0N Radio
-- 0N Reggae
-- 0N Rock
-- 0N Schlager
-- 0N Schlager Gold
-- 0N Schlager Kult
-- 0N Soft Pop
-- 0N Soft Rock
-- 0N Techno
-- 0N Top 40
-- 0N Volksmusik
-- 0N Weihnachten
-- 1A Classic Rock
-- 1A Rock
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
@@ -126,6 +86,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RIK Radio 1
 - RIK Radio 2
 - Rock FM İspanya
+- Rock The Bones Extreme
 - Rockland
 - Rádio 80FM
 - Rádio Botaréu
@@ -176,8 +137,48 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (13)
+## Son 24 saatte yeniden çalışmaya başlayanlar (53)
 
+- 0N Blues
+- 0N Christmas
+- 0N Classic Rock
+- 0N Deutsch Pop
+- 0N Deutsch Rap
+- 0N Deutsch Rock
+- 0N Disco
+- 0N Electro
+- 0N Evergreens
+- 0N Gay
+- 0N Gold
+- 0N Gothic
+- 0N Greatest Hits
+- 0N Heavy Metal
+- 0N Hot
+- 0N House
+- 0N Indie
+- 0N Jukebox
+- 0N K-Pop
+- 0N Klassik
+- 0N Latin
+- 0N Lounge
+- 0N Love
+- 0N Movies
+- 0N New Wave
+- 0N Party
+- 0N Radio
+- 0N Reggae
+- 0N Rock
+- 0N Schlager
+- 0N Schlager Gold
+- 0N Schlager Kult
+- 0N Soft Pop
+- 0N Soft Rock
+- 0N Techno
+- 0N Top 40
+- 0N Volksmusik
+- 0N Weihnachten
+- 1A Classic Rock
+- 1A Rock
 - Gerçek Radyo 95.9
 - Power Earth
 - Power Pop
