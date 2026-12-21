@@ -1,36 +1,46 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **21.12.2026 08:48 (Türkiye saati)**
+Son güncelleme: **21.12.2026 16:55 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (130)
+## Şu anda yayını olmayanlar (142)
 
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
 - AK Mega Radyo 88.5
+- Akustikland
 - Amazing Radio
 - Andromeda FM
+- Arabeskland
 - Arazaman
 - Asosye 99.7 FM
 - Baba Radyo
+- Babyland
 - Best FM
 - Cadena Roja
+- Classicland
 - Dada Radyo
 - dinamo.fm legacy
+- Discoland
 - DJ International
+- Doksanlar
 - Easyland
 - Epic Piano - Christmas Piano
 - Epic Piano - Great Concerts
 - ESKA 2
-- FM Trölli
+- Flow
+- Garaj Radyo
 - Giant Radio
+- Greekland
 - Grupo Centro
 - Halikarnas Radyo 105.8
+- Houseland
 - İTÜ Radyosu Jazz / Blues
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
+- Jazzland
 - Karaman Çağdaş FM 101.0
 - Karma Türk 90.0
 - KCRW Eclectic24
@@ -43,12 +53,15 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
+- Müzeyyen
+- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
 - Number1 Türk Rap
 - Number1 Türk Slow
 - Polis Radyosu
+- Popland
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
@@ -86,13 +99,12 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RIK Radio 1
 - RIK Radio 2
 - Rock FM İspanya
-- Rock The Bones Extreme
 - Rockland
 - Rádio 80FM
 - Rádio Botaréu
+- Sarı Tramvay
 - SBS PopAsia
 - SBS Radio 4
-- Serhat FM
 - Slow Türk
 - SomaFM Beat Blender
 - SomaFM Black Rock FM
@@ -130,14 +142,14 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - TRD 2 Altın
 - TRD 3 Sanat
 - TRD 4 Halk
-- Tropicana Bogotá
 - TRT Radyo 1
-- Tukker FM
+- Türküland
 - UnutamamFM
+- Yaren FM
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (53)
+## Son 24 saatte yeniden çalışmaya başlayanlar (54)
 
 - 0N Blues
 - 0N Christmas
@@ -179,16 +191,17 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 0N Weihnachten
 - 1A Classic Rock
 - 1A Rock
+- FM Trölli
 - Gerçek Radyo 95.9
 - Power Earth
 - Power Pop
 - Power Salsa
 - PowerTürk Dans
 - PowerTürk Rap
-- RADIO BOB! Southern Rock
-- RADIO BOB! Stoner Rock
-- RADIO BOB! Summer Rock Hits
-- RADIO BOB! Symphonic Metal
 - radiOrakel 99.3 FM
 - Radyo Bilim
 - Radyo Mars
+- Rock The Bones Extreme
+- Serhat FM
+- Tropicana Bogotá
+- Tukker FM

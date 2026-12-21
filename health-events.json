@@ -838,5 +838,137 @@
     "stationId": "0n-weihnachten",
     "name": "0N Weihnachten",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "tropicana-bogota",
+    "name": "Tropicana Bogotá",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "spilarinn-trolli",
+    "name": "FM Trölli",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "arabeskland",
+    "name": "Arabeskland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "classicland",
+    "name": "Classicland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "doksanlar",
+    "name": "Doksanlar",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "flow",
+    "name": "Flow",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "greekland",
+    "name": "Greekland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "houseland",
+    "name": "Houseland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "jazzland",
+    "name": "Jazzland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "muzeyyen",
+    "name": "Müzeyyen",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "popland",
+    "name": "Popland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "turkuland",
+    "name": "Türküland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "rock-the-bones-extreme",
+    "name": "Rock The Bones Extreme",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "tukker-fm",
+    "name": "Tukker FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-garaj-radyo",
+    "name": "Garaj Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-akustikland",
+    "name": "Akustikland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-sari-tramvay",
+    "name": "Sarı Tramvay",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-discoland",
+    "name": "Discoland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-babyland",
+    "name": "Babyland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "new_serhat_fm",
+    "name": "Serhat FM",
+    "type": "recovered"
   }
 ]
