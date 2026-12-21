@@ -970,5 +970,29 @@
     "stationId": "new_serhat_fm",
     "name": "Serhat FM",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "nrj",
+    "name": "NRJ",
+    "type": "offline"
   }
 ]

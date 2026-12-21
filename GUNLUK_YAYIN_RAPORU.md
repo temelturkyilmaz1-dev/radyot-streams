@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **21.12.2026 16:55 (Türkiye saati)**
+Son güncelleme: **22.12.2026 00:58 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (142)
+## Şu anda yayını olmayanlar (144)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -54,10 +54,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
-- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
+- NRJ
 - Number1 Türk Rap
 - Number1 Türk Slow
 - Polis Radyosu
@@ -65,6 +65,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
+- RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
 - Radio Boofi Classic
@@ -80,6 +81,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
+- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -149,7 +151,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (54)
+## Son 24 saatte yeniden çalışmaya başlayanlar (48)
 
 - 0N Blues
 - 0N Christmas
@@ -193,14 +195,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 1A Rock
 - FM Trölli
 - Gerçek Radyo 95.9
-- Power Earth
-- Power Pop
-- Power Salsa
-- PowerTürk Dans
-- PowerTürk Rap
+- Müzik Habercisi
 - radiOrakel 99.3 FM
-- Radyo Bilim
-- Radyo Mars
 - Rock The Bones Extreme
 - Serhat FM
 - Tropicana Bogotá
