@@ -1,13 +1,14 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **21.12.2026 00:00 (Türkiye saati)**
+Son güncelleme: **21.12.2026 03:09 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (166)
+## Şu anda yayını olmayanlar (169)
 
 - 0N Blues
 - 0N Christmas
+- 0N Classic Rock
 - 0N Deutsch Pop
 - 0N Deutsch Rap
 - 0N Deutsch Rock
@@ -33,6 +34,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 0N Party
 - 0N Radio
 - 0N Reggae
+- 0N Rock
 - 0N Schlager
 - 0N Schlager Gold
 - 0N Schlager Kult
@@ -42,6 +44,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 0N Top 40
 - 0N Volksmusik
 - 0N Weihnachten
+- 1A Classic Rock
+- 1A Rock
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
@@ -61,7 +65,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Epic Piano - Great Concerts
 - ESKA 2
 - FM Trölli
-- Gerçek Radyo 95.9
 - Giant Radio
 - Grupo Centro
 - Halikarnas Radyo 105.8
@@ -91,6 +94,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radar Lisboa 97.8
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
+- Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
 - Radio Harmonie
@@ -103,7 +107,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -173,8 +176,9 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (11)
+## Son 24 saatte yeniden çalışmaya başlayanlar (13)
 
+- Gerçek Radyo 95.9
 - Power Earth
 - Power Pop
 - Power Salsa
@@ -184,5 +188,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Stoner Rock
 - RADIO BOB! Summer Rock Hits
 - RADIO BOB! Symphonic Metal
+- radiOrakel 99.3 FM
 - Radyo Bilim
 - Radyo Mars

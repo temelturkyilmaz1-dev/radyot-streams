@@ -550,5 +550,47 @@
     "stationId": "radyo-bilim",
     "name": "Radyo Bilim",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "new_1a_classic_rock",
+    "name": "1A Classic Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "new_1a_rock",
+    "name": "1A Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "gercek-radyo-95-9",
+    "name": "Gerçek Radyo 95.9",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "0n-classicrock",
+    "name": "0N Classic Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "0n-rock",
+    "name": "0N Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "radio-boofi-classic",
+    "name": "Radio Boofi Classic",
+    "type": "offline"
   }
 ]
