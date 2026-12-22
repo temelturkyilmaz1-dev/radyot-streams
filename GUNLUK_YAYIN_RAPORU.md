@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **22.12.2026 06:00 (Türkiye saati)**
+Son güncelleme: **22.12.2026 12:52 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (144)
+## Şu anda yayını olmayanlar (146)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -41,6 +41,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Jazzland
+- Joe
 - Karaman Çağdaş FM 101.0
 - Karma Türk 90.0
 - KCRW Eclectic24
@@ -64,6 +65,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Popland
 - Power FM
 - Q107 Toronto
+- Qmusic 90's & 00's
+- QMUSIC NEDERLAND AAC HIGH
 - Radar Lisboa 97.8
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
@@ -106,7 +109,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Sarı Tramvay
 - SBS PopAsia
 - SBS Radio 4
-- Sevtek FM
 - Slow Türk
 - SomaFM Beat Blender
 - SomaFM Black Rock FM
@@ -151,52 +153,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (47)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
-- 0N Blues
-- 0N Christmas
-- 0N Classic Rock
-- 0N Deutsch Pop
-- 0N Deutsch Rap
-- 0N Deutsch Rock
-- 0N Disco
-- 0N Electro
-- 0N Evergreens
-- 0N Gay
-- 0N Gold
-- 0N Gothic
-- 0N Greatest Hits
-- 0N Heavy Metal
-- 0N Hot
-- 0N House
-- 0N Indie
-- 0N Jukebox
-- 0N K-Pop
-- 0N Klassik
-- 0N Latin
-- 0N Lounge
-- 0N Love
-- 0N Movies
-- 0N New Wave
-- 0N Party
-- 0N Radio
-- 0N Reggae
-- 0N Rock
-- 0N Schlager
-- 0N Schlager Gold
-- 0N Schlager Kult
-- 0N Soft Pop
-- 0N Soft Rock
-- 0N Techno
-- 0N Top 40
-- 0N Volksmusik
-- 0N Weihnachten
-- 1A Classic Rock
-- 1A Rock
 - FM Trölli
 - Müzik Habercisi
 - RADIO BOB! Symphonic Metal
 - Rock The Bones Extreme
 - Serhat FM
+- Sevtek FM
 - Tropicana Bogotá
 - Tukker FM

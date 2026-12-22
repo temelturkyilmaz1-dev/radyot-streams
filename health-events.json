@@ -1006,5 +1006,29 @@
     "stationId": "sevtek-fm",
     "name": "Sevtek FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "joe",
+    "name": "Joe",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "sevtek-fm",
+    "name": "Sevtek FM",
+    "type": "recovered"
   }
 ]
