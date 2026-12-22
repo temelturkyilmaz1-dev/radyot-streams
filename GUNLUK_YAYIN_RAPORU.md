@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **22.12.2026 00:58 (Türkiye saati)**
+Son güncelleme: **22.12.2026 06:00 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -65,7 +65,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
 - Radio Boofi Classic
@@ -107,6 +106,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Sarı Tramvay
 - SBS PopAsia
 - SBS Radio 4
+- Sevtek FM
 - Slow Türk
 - SomaFM Beat Blender
 - SomaFM Black Rock FM
@@ -151,7 +151,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Zenland
 - Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (48)
+## Son 24 saatte yeniden çalışmaya başlayanlar (47)
 
 - 0N Blues
 - 0N Christmas
@@ -194,9 +194,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 1A Classic Rock
 - 1A Rock
 - FM Trölli
-- Gerçek Radyo 95.9
 - Müzik Habercisi
-- radiOrakel 99.3 FM
+- RADIO BOB! Symphonic Metal
 - Rock The Bones Extreme
 - Serhat FM
 - Tropicana Bogotá
