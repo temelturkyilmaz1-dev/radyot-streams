@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **22.12.2026 20:23 (Türkiye saati)**
+Son güncelleme: **23.12.2026 01:14 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (142)
+## Şu anda yayını olmayanlar (140)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -19,6 +19,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Baba Radyo
 - Babyland
 - Best FM
+- Bison 1660
 - Cadena Roja
 - Classicland
 - Dada Radyo
@@ -79,7 +80,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -145,16 +145,16 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - TRT Radyo 1
 - Türküland
 - UnutamamFM
-- Yaren FM
 - Zenland
-- Çınar FM 91.8
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (7)
+## Son 24 saatte yeniden çalışmaya başlayanlar (9)
 
 - Joe
-- Müzik Habercisi
 - Qmusic 90's & 00's
 - QMUSIC NEDERLAND AAC HIGH
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
+- radiOrakel 99.3 FM
 - Sevtek FM
+- Yaren FM
+- Çınar FM 91.8

@@ -1054,5 +1054,29 @@
     "stationId": "joe",
     "name": "Joe",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "bison-1660",
+    "name": "Bison 1660",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "new_cinar_fm_91_8",
+    "name": "Çınar FM 91.8",
+    "type": "recovered"
   }
 ]
