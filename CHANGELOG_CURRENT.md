@@ -793,3 +793,8 @@ Son kaynak paketi: RadiOnline_1.6.5.28_2026-10-25.zip (`versionCode 69`)
   yeniden çalışmaya başlayanları otomatik gösterecek şekilde eklendi.
 - Uygulamaya, telefona veya e-postaya bildirim gönderilmez.
 
+
+## 23 Aralık 2026 — Trend Ankara’dan Kent Deha’ya dokuz yeni radyo
+
+- Trend Ankara, Radyo Ankara 106.7, Radio One 90.5, Sev Radyo 100.5, Bursa Olay FM 90.5, Radyo BRO 91.8, Radio Port 105.3, Tekirdağ Armoni FM 103.5 ve Kent Deha Radyo 103.5; doğrulanmış doğrudan yayınları, konumları, frekansları ve gerçek logolarıyla kataloğa eklendi.
+- İstanbul FM ve ERT Radio 80s katalogda zaten bulunduğundan mükerrer kayıt oluşturulmadı. Önceki Yeni Eklenenler işaretleri kapatıldı; yalnız bu dokuz yeni kayıt işaretlendi. Sürüm değiştirilmedi, APK veya ZIP hazırlanmadı.
