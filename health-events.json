@@ -1090,5 +1090,17 @@
     "stationId": "cobrox-radio-fm",
     "name": "COBrOx.RADiO.fm",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-23T09:06:03Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-23T09:06:03Z",
+    "stationId": "qmusic-het-foute-uur",
+    "name": "Qmusic Het Foute Uur",
+    "type": "offline"
   }
 ]
