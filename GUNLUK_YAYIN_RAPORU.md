@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **23.12.2026 19:43 (Türkiye saati)**
+Son güncelleme: **24.12.2026 00:37 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -21,6 +21,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Best FM
 - Bison 1660
 - Cadena Roja
+- Capital FM Réunion
 - Classicland
 - COBrOx.RADiO.fm
 - Dada Radyo
@@ -43,7 +44,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Jazzland
-- Karaman Çağdaş FM 101.0
 - Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
@@ -66,9 +66,9 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Popland
 - Power FM
 - Q107 Toronto
-- Qmusic 90's & 00's
-- Qmusic Het Foute Uur
 - Radar Lisboa 97.8
+- RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -149,12 +149,11 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (8)
+## Son 24 saatte yeniden çalışmaya başlayanlar (7)
 
-- Joe
+- Karaman Çağdaş FM 101.0
 - Qmusic 90's & 00's
-- QMUSIC NEDERLAND AAC HIGH
-- RADIO BOB! Women Of Rock
+- Qmusic Het Foute Uur
 - RADIO BOB! Woodstock
 - radiOrakel 99.3 FM
 - Yaren FM
