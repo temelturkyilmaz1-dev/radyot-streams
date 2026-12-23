@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **23.12.2026 12:06 (Türkiye saati)**
+Son güncelleme: **23.12.2026 19:43 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -149,7 +149,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (9)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
 - Joe
 - Qmusic 90's & 00's
@@ -157,6 +157,5 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
 - radiOrakel 99.3 FM
-- Sevtek FM
 - Yaren FM
 - Çınar FM 91.8
