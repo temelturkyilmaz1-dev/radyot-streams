@@ -1,6 +1,161 @@
 # RadiOnline günlük yayın raporu
 
-Bu dosya, ilk 20 dakikalık yayın kontrolü çalıştığında otomatik olarak güncellenecek.
+Son güncelleme: **23.12.2026 19:43 (Türkiye saati)**
 
-Yalnızca şu anda yayını olmayan radyolar ile son 24 saatte yeniden çalışmaya
-başlayan radyolar gösterilir. Uygulamaya veya e-postaya bildirim gönderilmez.
+Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
+
+## Şu anda yayını olmayanlar (142)
+
+- 40ROCK Radio
+- 92.7 Mix FM
+- Actitud 100.9
+- AK Mega Radyo 88.5
+- Akustikland
+- Amazing Radio
+- Andromeda FM
+- Arabeskland
+- Arazaman
+- Asosye 99.7 FM
+- Baba Radyo
+- Babyland
+- Best FM
+- Bison 1660
+- Cadena Roja
+- Classicland
+- COBrOx.RADiO.fm
+- Dada Radyo
+- dinamo.fm legacy
+- Discoland
+- DJ International
+- Doksanlar
+- Easyland
+- Epic Piano - Christmas Piano
+- Epic Piano - Great Concerts
+- ESKA 2
+- Flow
+- Garaj Radyo
+- Giant Radio
+- Greekland
+- Grupo Centro
+- Halikarnas Radyo 105.8
+- Houseland
+- İTÜ Radyosu Jazz / Blues
+- İTÜ Radyosu Klasik
+- İTÜ Radyosu Rock
+- Jazzland
+- Karaman Çağdaş FM 101.0
+- Karma Türk 90.0
+- KCRW Eclectic24
+- Kral Pop
+- La Suprema 96.1
+- Latvijas Radio 1
+- Láser Inglés 92.9
+- Main Character
+- Medya FM 94.0
+- Mercan FM 101.5
+- Mersin FM 104.6
+- Meteorolojinin Sesi Radyosu
+- Müzeyyen
+- Napa Radio 106.3
+- Nostaljinin Sesi
+- NPO Radio 6 Soul & Jazz
+- NRJ
+- Number1 Türk Rap
+- Number1 Türk Slow
+- Polis Radyosu
+- Popland
+- Power FM
+- Q107 Toronto
+- Qmusic 90's & 00's
+- Qmusic Het Foute Uur
+- Radar Lisboa 97.8
+- Radio Boofi Classic
+- Radio Corazón
+- Radio ERBOL 100.9
+- Radio Harmonie
+- Radio Huanta 2000
+- Radio Koyeba 104.9
+- Radio Mix
+- Radio Nuevitas 103.5
+- Radio Onda Rossa
+- Radio PIK 100 FM
+- Radio Puls Luxembourg
+- Radio RaBe
+- Radio Roma Sound
+- RadioTEDU AI English
+- RadioTEDU AI Français
+- Radyo 2000
+- Radyo Aktif FM Kütahya
+- Radyo Anadolu
+- Radyo Clas
+- Radyo Gri
+- Radyo Hit Turkiye
+- Radyo Horoz 105.0
+- Radyo İLEF
+- Radyo Ki 94.9
+- Radyo Kuzey Ege 90.0
+- Radyo Slow Time
+- Radyo Soma FM
+- Real FM 97.8
+- RES FM
+- RIK Radio 1
+- RIK Radio 2
+- Rock FM İspanya
+- Rockland
+- Rádio 80FM
+- Rádio Botaréu
+- Sarı Tramvay
+- SBS PopAsia
+- SBS Radio 4
+- Slow Türk
+- SomaFM Beat Blender
+- SomaFM Black Rock FM
+- SomaFM Boot Liquor
+- SomaFM Covers
+- SomaFM Deep Space One
+- SomaFM Digitalis
+- SomaFM Drone Zone
+- SomaFM Dub Step Beyond
+- SomaFM Fluid
+- SomaFM Folk Forward
+- SomaFM Groove Salad
+- SomaFM Groove Salad Classic
+- SomaFM Heavyweight Reggae
+- SomaFM Illinois Street Lounge
+- SomaFM Indie Pop Rocks!
+- SomaFM Left Coast 70s
+- SomaFM Lush
+- SomaFM Metal Detector
+- SomaFM PopTron
+- SomaFM Secret Agent
+- SomaFM Seven Inch Soul
+- SomaFM Sonic Universe
+- SomaFM Space Station Soma
+- SomaFM Suburbs of Goa
+- SomaFM Synphaera Radio
+- SomaFM The Trip
+- SomaFM Underground 80s
+- SomaFM Vaporwaves
+- Super 45 FM
+- Tele Radio Stereo
+- Trakya FM
+- TRD 1 Ekstra
+- TRD 1 Türk Radyo Dünyası
+- TRD 2 Altın
+- TRD 3 Sanat
+- TRD 4 Halk
+- TRT Radyo 1
+- Türküland
+- UnutamamFM
+- Zenland
+
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
+
+- Joe
+- Qmusic 90's & 00's
+- QMUSIC NEDERLAND AAC HIGH
+- RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
+- radiOrakel 99.3 FM
+- Yaren FM
+- Çınar FM 91.8

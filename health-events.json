@@ -1,1 +1,1106 @@
-[]
+[
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radyo-piryolu",
+    "name": "Radyo Piryolu",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T00:42:44Z",
+    "stationId": "qmusic-be",
+    "name": "Qmusic BE",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T05:46:03Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T11:18:44Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T11:18:44Z",
+    "stationId": "super45-fm-chile",
+    "name": "Super 45 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T15:58:37Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T15:58:37Z",
+    "stationId": "new_serhat_fm",
+    "name": "Serhat FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T19:30:08Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-19T22:33:48Z",
+    "stationId": "dj-international-italy",
+    "name": "DJ International",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-19T22:33:48Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "tropicana-bogota",
+    "name": "Tropicana Bogotá",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-pop",
+    "name": "Power Pop",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "powerturk-dans",
+    "name": "PowerTürk Dans",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-southernrock",
+    "name": "RADIO BOB! Southern Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-stonerrock",
+    "name": "RADIO BOB! Stoner Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-earth",
+    "name": "Power Earth",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-turk-rap",
+    "name": "PowerTürk Rap",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T01:27:33Z",
+    "stationId": "power-salsa",
+    "name": "Power Salsa",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "karma-turk",
+    "name": "Karma Türk 90.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "baba-radyo",
+    "name": "Baba Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "best-fm",
+    "name": "Best FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "keyf-station",
+    "name": "Radio Mix",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-southernrock",
+    "name": "RADIO BOB! Southern Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-stonerrock",
+    "name": "RADIO BOB! Stoner Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radio-bob-summerrock",
+    "name": "RADIO BOB! Summer Rock Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T07:05:14Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T13:27:18Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T13:27:18Z",
+    "stationId": "tukker-fm",
+    "name": "Tukker FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-pop",
+    "name": "Power Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "powerturk-dans",
+    "name": "PowerTürk Dans",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-earth",
+    "name": "Power Earth",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-turk-rap",
+    "name": "PowerTürk Rap",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T17:59:21Z",
+    "stationId": "power-salsa",
+    "name": "Power Salsa",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "new_0n_disco",
+    "name": "0N Disco",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "new_0n_indie",
+    "name": "0N Indie",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "radyo-mars",
+    "name": "Radyo Mars",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-radio",
+    "name": "0N Radio",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-blues",
+    "name": "0N Blues",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-christmas",
+    "name": "0N Christmas",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-deutschpop",
+    "name": "0N Deutsch Pop",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-deutschrap",
+    "name": "0N Deutsch Rap",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-deutschrock",
+    "name": "0N Deutsch Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-electro",
+    "name": "0N Electro",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-evergreens",
+    "name": "0N Evergreens",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-gay",
+    "name": "0N Gay",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-gold",
+    "name": "0N Gold",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-gothic",
+    "name": "0N Gothic",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-greatesthits",
+    "name": "0N Greatest Hits",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-heavymetal",
+    "name": "0N Heavy Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-hot",
+    "name": "0N Hot",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-house",
+    "name": "0N House",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-jukebox",
+    "name": "0N Jukebox",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-klassik",
+    "name": "0N Klassik",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-kpop",
+    "name": "0N K-Pop",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-latin",
+    "name": "0N Latin",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-lounge",
+    "name": "0N Lounge",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-love",
+    "name": "0N Love",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-movies",
+    "name": "0N Movies",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-newwave",
+    "name": "0N New Wave",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-party",
+    "name": "0N Party",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-reggae",
+    "name": "0N Reggae",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-schlager",
+    "name": "0N Schlager",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-schlagergold",
+    "name": "0N Schlager Gold",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-schlagerkult",
+    "name": "0N Schlager Kult",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-softpop",
+    "name": "0N Soft Pop",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-softrock",
+    "name": "0N Soft Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-techno",
+    "name": "0N Techno",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-top40",
+    "name": "0N Top 40",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-volksmusik",
+    "name": "0N Volksmusik",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "0n-weihnachten",
+    "name": "0N Weihnachten",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-20T21:00:30Z",
+    "stationId": "radyo-bilim",
+    "name": "Radyo Bilim",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "new_1a_classic_rock",
+    "name": "1A Classic Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "new_1a_rock",
+    "name": "1A Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "gercek-radyo-95-9",
+    "name": "Gerçek Radyo 95.9",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "0n-classicrock",
+    "name": "0N Classic Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "0n-rock",
+    "name": "0N Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T00:09:17Z",
+    "stationId": "radio-boofi-classic",
+    "name": "Radio Boofi Classic",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_0n_disco",
+    "name": "0N Disco",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_0n_indie",
+    "name": "0N Indie",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_1a_classic_rock",
+    "name": "1A Classic Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "new_1a_rock",
+    "name": "1A Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "rock-the-bones-extreme",
+    "name": "Rock The Bones Extreme",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-radio",
+    "name": "0N Radio",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-blues",
+    "name": "0N Blues",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-christmas",
+    "name": "0N Christmas",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-classicrock",
+    "name": "0N Classic Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschpop",
+    "name": "0N Deutsch Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschrap",
+    "name": "0N Deutsch Rap",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-deutschrock",
+    "name": "0N Deutsch Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-electro",
+    "name": "0N Electro",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-evergreens",
+    "name": "0N Evergreens",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gay",
+    "name": "0N Gay",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gold",
+    "name": "0N Gold",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-gothic",
+    "name": "0N Gothic",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-greatesthits",
+    "name": "0N Greatest Hits",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-heavymetal",
+    "name": "0N Heavy Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-hot",
+    "name": "0N Hot",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-house",
+    "name": "0N House",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-jukebox",
+    "name": "0N Jukebox",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-klassik",
+    "name": "0N Klassik",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-kpop",
+    "name": "0N K-Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-latin",
+    "name": "0N Latin",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-lounge",
+    "name": "0N Lounge",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-love",
+    "name": "0N Love",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-movies",
+    "name": "0N Movies",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-newwave",
+    "name": "0N New Wave",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-party",
+    "name": "0N Party",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-reggae",
+    "name": "0N Reggae",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-rock",
+    "name": "0N Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlager",
+    "name": "0N Schlager",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlagergold",
+    "name": "0N Schlager Gold",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-schlagerkult",
+    "name": "0N Schlager Kult",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-softpop",
+    "name": "0N Soft Pop",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-softrock",
+    "name": "0N Soft Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-techno",
+    "name": "0N Techno",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-top40",
+    "name": "0N Top 40",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-volksmusik",
+    "name": "0N Volksmusik",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T05:48:29Z",
+    "stationId": "0n-weihnachten",
+    "name": "0N Weihnachten",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "tropicana-bogota",
+    "name": "Tropicana Bogotá",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "spilarinn-trolli",
+    "name": "FM Trölli",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "arabeskland",
+    "name": "Arabeskland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "classicland",
+    "name": "Classicland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "doksanlar",
+    "name": "Doksanlar",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "flow",
+    "name": "Flow",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "greekland",
+    "name": "Greekland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "houseland",
+    "name": "Houseland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "jazzland",
+    "name": "Jazzland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "muzeyyen",
+    "name": "Müzeyyen",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "popland",
+    "name": "Popland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "turkuland",
+    "name": "Türküland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "rock-the-bones-extreme",
+    "name": "Rock The Bones Extreme",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "tukker-fm",
+    "name": "Tukker FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-garaj-radyo",
+    "name": "Garaj Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-akustikland",
+    "name": "Akustikland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-sari-tramvay",
+    "name": "Sarı Tramvay",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-discoland",
+    "name": "Discoland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "radyohome-babyland",
+    "name": "Babyland",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T13:55:24Z",
+    "stationId": "new_serhat_fm",
+    "name": "Serhat FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-21T21:58:28Z",
+    "stationId": "nrj",
+    "name": "NRJ",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T03:00:20Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T03:00:20Z",
+    "stationId": "sevtek-fm",
+    "name": "Sevtek FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "joe",
+    "name": "Joe",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T09:52:34Z",
+    "stationId": "sevtek-fm",
+    "name": "Sevtek FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T17:23:49Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T17:23:49Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T17:23:49Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T17:23:49Z",
+    "stationId": "joe",
+    "name": "Joe",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "bison-1660",
+    "name": "Bison 1660",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "yaren-fm",
+    "name": "Yaren FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-22T22:14:24Z",
+    "stationId": "new_cinar_fm_91_8",
+    "name": "Çınar FM 91.8",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-23T02:28:42Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-23T02:28:42Z",
+    "stationId": "cobrox-radio-fm",
+    "name": "COBrOx.RADiO.fm",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-23T09:06:03Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-23T09:06:03Z",
+    "stationId": "qmusic-het-foute-uur",
+    "name": "Qmusic Het Foute Uur",
+    "type": "offline"
+  }
+]
