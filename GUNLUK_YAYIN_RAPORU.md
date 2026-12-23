@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **23.12.2026 01:14 (Türkiye saati)**
+Son güncelleme: **23.12.2026 05:28 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -22,6 +22,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Bison 1660
 - Cadena Roja
 - Classicland
+- COBrOx.RADiO.fm
 - Dada Radyo
 - dinamo.fm legacy
 - Discoland
@@ -66,7 +67,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -147,13 +147,14 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (9)
+## Son 24 saatte yeniden çalışmaya başlayanlar (10)
 
 - Joe
 - Qmusic 90's & 00's
 - QMUSIC NEDERLAND AAC HIGH
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
 - radiOrakel 99.3 FM
 - Sevtek FM
 - Yaren FM

@@ -1078,5 +1078,17 @@
     "stationId": "new_cinar_fm_91_8",
     "name": "Çınar FM 91.8",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-23T02:28:42Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-23T02:28:42Z",
+    "stationId": "cobrox-radio-fm",
+    "name": "COBrOx.RADiO.fm",
+    "type": "offline"
   }
 ]
