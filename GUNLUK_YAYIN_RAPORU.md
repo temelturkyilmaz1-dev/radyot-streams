@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **24.12.2026 11:07 (Türkiye saati)**
+Son güncelleme: **24.12.2026 18:47 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (141)
+## Şu anda yayını olmayanlar (138)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -22,7 +22,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Bison 1660
 - Cadena Roja
 - Classicland
-- COBrOx.RADiO.fm
 - Dada Radyo
 - dinamo.fm legacy
 - Discoland
@@ -80,7 +79,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- Radio WORM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -89,7 +87,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
-- Radyo Horoz 105.0
 - Radyo İLEF
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
@@ -148,11 +145,14 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (6)
+## Son 24 saatte yeniden çalışmaya başlayanlar (9)
 
 - Capital FM Réunion
+- COBrOx.RADiO.fm
 - Karaman Çağdaş FM 101.0
 - Qmusic 90's & 00's
 - Qmusic Het Foute Uur
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
+- Radio WORM
+- Radyo Horoz 105.0

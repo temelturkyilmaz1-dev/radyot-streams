@@ -1168,5 +1168,23 @@
     "stationId": "capital-fm-reunion",
     "name": "Capital FM Réunion",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T15:47:53Z",
+    "stationId": "radio-worm",
+    "name": "Radio WORM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T15:47:53Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T15:47:53Z",
+    "stationId": "cobrox-radio-fm",
+    "name": "COBrOx.RADiO.fm",
+    "type": "recovered"
   }
 ]
