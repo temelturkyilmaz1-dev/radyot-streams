@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **24.12.2026 04:52 (Türkiye saati)**
+Son güncelleme: **24.12.2026 11:07 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -21,7 +21,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Best FM
 - Bison 1660
 - Cadena Roja
-- Capital FM Réunion
 - Classicland
 - COBrOx.RADiO.fm
 - Dada Radyo
@@ -81,6 +80,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
+- Radio WORM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -150,9 +150,9 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 
 ## Son 24 saatte yeniden çalışmaya başlayanlar (6)
 
+- Capital FM Réunion
 - Karaman Çağdaş FM 101.0
 - Qmusic 90's & 00's
 - Qmusic Het Foute Uur
 - RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - RADIO BOB! Woodstock

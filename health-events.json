@@ -1156,5 +1156,17 @@
     "stationId": "radio-bob-woodstock",
     "name": "RADIO BOB! Woodstock",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T08:07:09Z",
+    "stationId": "radio-worm",
+    "name": "Radio WORM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T08:07:09Z",
+    "stationId": "capital-fm-reunion",
+    "name": "Capital FM Réunion",
+    "type": "recovered"
   }
 ]
