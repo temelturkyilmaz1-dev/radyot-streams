@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **24.12.2026 00:37 (Türkiye saati)**
+Son güncelleme: **24.12.2026 04:52 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (142)
+## Şu anda yayını olmayanlar (141)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -54,6 +54,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Medya FM 94.0
 - Mercan FM 101.5
 - Mersin FM 104.6
+- MetalRadio Argentina
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
 - Napa Radio 106.3
@@ -67,8 +68,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -149,12 +148,11 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (7)
+## Son 24 saatte yeniden çalışmaya başlayanlar (6)
 
 - Karaman Çağdaş FM 101.0
 - Qmusic 90's & 00's
 - Qmusic Het Foute Uur
+- RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
-- radiOrakel 99.3 FM
-- Yaren FM
-- Çınar FM 91.8
+- RADIO BOB! Woodstock

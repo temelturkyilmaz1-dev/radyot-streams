@@ -1138,5 +1138,23 @@
     "stationId": "qmusic-het-foute-uur",
     "name": "Qmusic Het Foute Uur",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T01:52:58Z",
+    "stationId": "metalradio-argentina",
+    "name": "MetalRadio Argentina",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T01:52:58Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T01:52:58Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
   }
 ]
