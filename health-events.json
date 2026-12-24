@@ -1186,5 +1186,53 @@
     "stationId": "cobrox-radio-fm",
     "name": "COBrOx.RADiO.fm",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "metalradio-argentina",
+    "name": "MetalRadio Argentina",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "q107-toronto",
+    "name": "Q107 Toronto",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "qmusic-het-foute-uur",
+    "name": "Qmusic Het Foute Uur",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-24T21:00:22Z",
+    "stationId": "radio-horizontes-sucre",
+    "name": "Radio Horizontes Sucre",
+    "type": "offline"
   }
 ]
