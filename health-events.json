@@ -1258,5 +1258,17 @@
     "stationId": "sorgun-fm-926",
     "name": "Sorgun FM 92.6",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-25T07:45:59Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-25T07:45:59Z",
+    "stationId": "mydonose-turk",
+    "name": "Mydonose Türk",
+    "type": "offline"
   }
 ]

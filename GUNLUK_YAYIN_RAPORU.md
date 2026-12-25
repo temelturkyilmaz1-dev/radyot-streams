@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **25.12.2026 04:06 (Türkiye saati)**
+Son güncelleme: **25.12.2026 10:45 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -53,6 +53,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
+- Mydonose Türk
 - Müzeyyen
 - Napa Radio 106.3
 - Nostaljinin Sesi
@@ -82,7 +83,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -151,14 +151,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - UnutamamFM
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (9)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
 - Capital FM Réunion
 - COBrOx.RADiO.fm
 - MetalRadio Argentina
 - Q107 Toronto
 - QMUSIC NEDERLAND AAC HIGH
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio WORM
+- radiOrakel 99.3 FM
 - Radyo Horoz 105.0
