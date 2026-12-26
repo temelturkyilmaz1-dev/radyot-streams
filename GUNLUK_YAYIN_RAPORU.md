@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **26.12.2026 21:37 (Türkiye saati)**
+Son güncelleme: **27.12.2026 01:25 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
