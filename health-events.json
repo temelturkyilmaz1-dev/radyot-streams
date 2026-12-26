@@ -1372,5 +1372,29 @@
     "stationId": "sorgun-fm-926",
     "name": "Sorgun FM 92.6",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T18:37:34Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T18:37:34Z",
+    "stationId": "qmusic-be",
+    "name": "Qmusic BE",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T18:37:34Z",
+    "stationId": "qmusic-het-foute-uur",
+    "name": "Qmusic Het Foute Uur",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T18:37:34Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "recovered"
   }
 ]
