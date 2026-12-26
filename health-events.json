@@ -1294,5 +1294,41 @@
     "stationId": "qmusic-nederland-aac-high",
     "name": "QMUSIC NEDERLAND AAC HIGH",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "deepinradio",
+    "name": "Deepinradio",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "yeni-radyo-her-an-yeni",
+    "name": "Yeni Radyo “Her An Yeni”",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "buzz-fm-vanuatu-963",
+    "name": "Buzz FM 96.3",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-26T00:49:26Z",
+    "stationId": "new_aktif_fm_91_7",
+    "name": "Aktif FM 91.7",
+    "type": "offline"
   }
 ]
