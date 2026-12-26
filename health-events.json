@@ -1330,5 +1330,11 @@
     "stationId": "new_aktif_fm_91_7",
     "name": "Aktif FM 91.7",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-26T06:56:18Z",
+    "stationId": "qmusic-be",
+    "name": "Qmusic BE",
+    "type": "offline"
   }
 ]
