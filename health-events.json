@@ -1336,5 +1336,41 @@
     "stationId": "qmusic-be",
     "name": "Qmusic BE",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "deepinradio",
+    "name": "Deepinradio",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-26T13:57:56Z",
+    "stationId": "sorgun-fm-926",
+    "name": "Sorgun FM 92.6",
+    "type": "recovered"
   }
 ]

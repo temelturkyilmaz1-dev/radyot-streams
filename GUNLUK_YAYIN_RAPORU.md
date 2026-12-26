@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **26.12.2026 09:56 (Türkiye saati)**
+Son güncelleme: **26.12.2026 16:57 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (151)
+## Şu anda yayını olmayanlar (145)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -25,7 +25,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Cadena Roja
 - Classicland
 - Dada Radyo
-- Deepinradio
 - dinamo.fm legacy
 - Discoland
 - DJ International
@@ -72,9 +71,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Qmusic Het Foute Uur
 - QMUSIC NEDERLAND AAC HIGH
 - Radar Lisboa 97.8
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -89,7 +85,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -143,7 +138,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - SomaFM The Trip
 - SomaFM Underground 80s
 - SomaFM Vaporwaves
-- Sorgun FM 92.6
 - Super 45 FM
 - Tele Radio Stereo
 - Trakya FM
@@ -158,8 +152,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (3)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
+- Deepinradio
 - Mydonose Türk
+- RADIO BOB! Symphonic Metal
+- RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
 - radiOrakel 99.3 FM
 - Radyo Çağdaş 89.5
+- Sorgun FM 92.6
