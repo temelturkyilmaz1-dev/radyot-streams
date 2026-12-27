@@ -74,6 +74,36 @@ jobs:
               )
               changed_paths = set(diff.stdout.splitlines())
 
+          def station_ids_at(revision):
+              old = subprocess.run(
+                  ["git", "show", f"{revision}:stations.json"],
+                  check=False, capture_output=True, encoding="utf-8"
+              )
+              if old.returncode != 0:
+                  return None
+              return {
+                  item["id"] for item in json.loads(old.stdout).get("stations", [])
+                  if isinstance(item, dict) and item.get("id")
+              }
+
+          # Later status/logo edits must not become a new station batch.
+          revisions = subprocess.check_output(
+              ["git", "log", "--first-parent", "--format=%H", "--", "stations.json"],
+              encoding="utf-8"
+          ).splitlines()
+          for revision in revisions:
+              previous_ids = station_ids_at(revision + "^1")
+              current_ids = station_ids_at(revision)
+              if previous_ids is None or current_ids is None:
+                  break
+              added = current_ids - previous_ids
+              if added:
+                  for station in stations:
+                      if isinstance(station, dict):
+                          station["newlyAdded"] = station.get("id") in added and station.get("enabled") is not False
+                  print(f"Yeni eklenen istasyon grubu: {len(added)} kayıt.")
+                  break
+
           bootstrap = pathlib.Path("cloudflare_logo_repairs/kv_logo_repairs.json")
           # Ücretsiz KV planında günlük 1.000 yazma sınırı var. Eski tam onarım
           # paketi 1.000'den fazla anahtar içerdiği için otomatik çalıştırılmaz.

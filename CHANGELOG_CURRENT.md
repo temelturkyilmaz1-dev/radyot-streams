@@ -1,5 +1,7 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Yeni Eklenenler yalnız SmoothJazz.com Global ve SmoothLounge.com Global kayıtlarını gösterir.
+
 - SmoothJazz.com Global ve SmoothLounge.com Global, ayrı resmî HTTPS yayınları
   ve yayıncının logolarıyla kataloğa eklendi.
 - 101 Smooth Jazz, aynı istasyon kimliğini veren HTTPS adresine geçirildi.
