@@ -1,6 +1,9 @@
 # Henüz paketlenmemiş değişiklikler
 
-- Yeni Eklenenler yalnız SmoothJazz.com Global ve SmoothLounge.com Global kayıtlarını gösterir.
+- Alem FM Slow, Plaktan, Farabesk ve Atmosfer, resmî HTTPS akışları ve
+  resmî kanal logolarıyla ayrı kayıtlar olarak eklendi.
+- Yeni Eklenenler yalnız bu dört istasyonu gösterir. Ana Alem FM kaydı
+  korundu ve önceki SmoothJazz grubunun yeni işaretleri kaldırıldı.
 
 - SmoothJazz.com Global ve SmoothLounge.com Global, ayrı resmî HTTPS yayınları
   ve yayıncının logolarıyla kataloğa eklendi.

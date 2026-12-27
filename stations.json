@@ -2,6 +2,58 @@
   "schemaVersion": 1,
   "stations": [
     {
+      "id": "alem-fm-slow",
+      "name": "Alem FM Slow",
+      "enabled": true,
+      "urls": [
+        "https://alemfm.radyotvonline.net/alemfmslow"
+      ],
+      "website": "https://www.alemfm.com/sayfalar/yayin-agi",
+      "content": "Slow müzik",
+      "location": "İstanbul, Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-slow.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "alem-fm-plaktan",
+      "name": "Alem FM Plaktan",
+      "enabled": true,
+      "urls": [
+        "https://alemfm.radyotvonline.net/alemplaktan"
+      ],
+      "website": "https://www.alemfm.com/sayfalar/yayin-agi",
+      "content": "Plak ve nostalji seçkisi",
+      "location": "İstanbul, Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-plaktan.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "alem-fm-farabesk",
+      "name": "Alem FM Farabesk",
+      "enabled": true,
+      "urls": [
+        "https://alemfm.radyotvonline.net/alemfarabesk"
+      ],
+      "website": "https://www.alemfm.com/sayfalar/yayin-agi",
+      "content": "Arabesk müzik",
+      "location": "İstanbul, Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-farabesk.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "alem-fm-atmosfer",
+      "name": "Alem FM Atmosfer",
+      "enabled": true,
+      "urls": [
+        "https://alemfm.radyotvonline.net/alematmosfer"
+      ],
+      "website": "https://www.alemfm.com/sayfalar/yayin-agi",
+      "content": "Atmosfer temalı müzik seçkisi",
+      "location": "İstanbul, Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-atmosfer.webp",
+      "newlyAdded": true
+    },
+    {
       "id": "smoothjazz-global",
       "name": "SmoothJazz.com Global",
       "enabled": true,
@@ -14,7 +66,7 @@
       "content": "Smooth jazz, caz füzyonu, soul ve çağdaş caz",
       "location": "Monterey Körfezi, Kaliforniya, ABD",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/smoothjazz-global.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "smoothlounge-global",
@@ -29,7 +81,7 @@
       "content": "Chillout, lounge, downtempo ve elektro caz",
       "location": "Monterey Körfezi, Kaliforniya, ABD",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/smoothlounge-global.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "radio-argovia",
