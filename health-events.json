@@ -1396,5 +1396,29 @@
     "stationId": "qmusic-nederland-aac-high",
     "name": "QMUSIC NEDERLAND AAC HIGH",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-27T01:55:35Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T01:55:35Z",
+    "stationId": "radio-bob-symphmetal",
+    "name": "RADIO BOB! Symphonic Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T01:55:35Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T01:55:35Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
   }
 ]
