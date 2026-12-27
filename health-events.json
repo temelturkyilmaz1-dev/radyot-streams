@@ -1468,5 +1468,17 @@
     "stationId": "new_aktif_fm_91_7",
     "name": "Aktif FM 91.7",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-27T23:29:19Z",
+    "stationId": "loops-radio",
+    "name": "loops radio",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T23:29:19Z",
+    "stationId": "buzz-fm-vanuatu-963",
+    "name": "Buzz FM 96.3",
+    "type": "recovered"
   }
 ]

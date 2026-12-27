@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **27.12.2026 22:54 (Türkiye saati)**
+Son güncelleme: **28.12.2026 02:29 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -20,7 +20,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Babyland
 - Best FM
 - Bison 1660
-- Buzz FM 96.3
 - Cadena Roja
 - Classicland
 - Dada Radyo
@@ -48,6 +47,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Kral Pop
 - La Suprema 96.1
 - Latvijas Radio 1
+- loops radio
 - Láser Inglés 92.9
 - Main Character
 - Medya FM 94.0
@@ -154,8 +154,9 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (3)
+## Son 24 saatte yeniden çalışmaya başlayanlar (4)
 
 - Aktif FM 91.7
+- Buzz FM 96.3
 - Qmusic 90's & 00's
 - QMUSIC NEDERLAND AAC HIGH
