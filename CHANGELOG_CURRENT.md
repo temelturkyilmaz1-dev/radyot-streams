@@ -1,5 +1,12 @@
 # Henüz paketlenmemiş değişiklikler
 
+- SmoothJazz.com Global ve SmoothLounge.com Global, ayrı resmî HTTPS yayınları
+  ve yayıncının logolarıyla kataloğa eklendi.
+- 101 Smooth Jazz, aynı istasyon kimliğini veren HTTPS adresine geçirildi.
+- Jazz24 için resmî 128 kbps MP3 ana adresi ile 256 ve 64 kbps AAC yedekleri
+  kullanıldı. Smooth Jazz Florida'nın mevcut kaydı korundu.
+- Yayın adresleri ses açılmadan HTTP başlıklarıyla doğrulandı.
+
 - GitHub yayın sağlığı kontrolü 20 dakikada bir çalışacak şekilde
   ayarlandı. Üç ardışık kontrolde yayını kesilen ve yeniden düzelen
   radyolar 35 günlük hareket kaydında tutuluyor.

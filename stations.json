@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "stations": [
     {
+      "id": "smoothjazz-global",
+      "name": "SmoothJazz.com Global",
+      "enabled": true,
+      "urls": [
+        "https://smoothjazz.cdnstream1.com/2585_320.mp3",
+        "https://smoothjazz.cdnstream1.com/2585_128.mp3",
+        "https://smoothjazz.cdnstream1.com/2585_64.aac"
+      ],
+      "website": "https://www.smoothjazz.com/",
+      "content": "Smooth jazz, caz füzyonu, soul ve çağdaş caz",
+      "location": "Monterey Körfezi, Kaliforniya, ABD",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/smoothjazz-global.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "smoothlounge-global",
+      "name": "SmoothLounge.com Global",
+      "enabled": true,
+      "urls": [
+        "https://smoothjazz.cdnstream1.com/2586_320.mp3",
+        "https://smoothjazz.cdnstream1.com/2586_128.mp3",
+        "https://smoothjazz.cdnstream1.com/2586_64.aac"
+      ],
+      "website": "https://www.smoothjazz.com/smoothlounge-player",
+      "content": "Chillout, lounge, downtempo ve elektro caz",
+      "location": "Monterey Körfezi, Kaliforniya, ABD",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/smoothlounge-global.webp",
+      "newlyAdded": true
+    },
+    {
       "id": "radio-argovia",
       "name": "Radio Argovia",
       "enabled": true,
@@ -33,7 +63,7 @@
       "name": "101 Smooth Jazz",
       "enabled": true,
       "urls": [
-        "http://jking.cdnstream1.com/b22139_128mp3"
+        "https://jking.cdnstream1.com/b22139_128mp3"
       ],
       "website": "https://www.101smoothjazz.com/",
       "content": "Kesintisiz smooth jazz",
@@ -21557,7 +21587,7 @@
     {"id":"pdf100-rds-100-grandi-successi","name":"RDS 100% Grandi Successi","urls":["https://stream.rds.radio/audio/rds.stream_aac64/chunklist.m3u8"],"website":"https://www.rds.it/","content":"İtalyan ve uluslararası hitler; İtalyanca","location":"Roma, İtalya","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_rds-100-grandi-successi.webp","newlyAdded":false},
     {"id":"pdf100-technobase-fm","name":"TechnoBase.FM","urls":["https://listener3.mp3.tb-group.fm/tb.mp3"],"website":"","content":"HandsUp, techno ve elektronik müzik; Almanca","location":"Almanya","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_technobase-fm.webp","newlyAdded":false},
     {"id":"pdf100-ibiza-global-radio","name":"Ibiza Global Radio","urls":["http://ibizaglobalradio.streaming-pro.com:8024/"],"website":"http://www.ibizaglobalradio.com/","content":"Elektronik, house ve chillout; İspanyolca ve İngilizce","location":"İbiza, İspanya","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_ibiza-global-radio.webp","newlyAdded":false},
-    {"id":"pdf100-jazz24","name":"Jazz24","urls":["https://knkx-live-a.edge.audiocdn.com/6285_256k"],"website":"https://www.jazz24.org/","content":"Caz; İngilizce","location":"Seattle, ABD","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_jazz24.webp","newlyAdded":false},
+    {"id":"pdf100-jazz24","name":"Jazz24","urls":["https://knkx-live-a.edge.audiocdn.com/6285_128k","https://knkx-live-a.edge.audiocdn.com/6285_256k","https://knkx-live-a.edge.audiocdn.com/6285_64k"],"website":"https://www.jazz24.org/","content":"Caz; İngilizce","location":"Seattle ve Tacoma, Washington, ABD","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_jazz24.webp","newlyAdded":false},
     {"id":"pdf100-smooth-jazz-florida","name":"Smooth Jazz Florida","urls":["https://streaming.live365.com/a57422"],"website":"https://smoothjazzflorida.com/","content":"Smooth jazz; İngilizce","location":"Florida, ABD","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_smooth-jazz-florida.webp","newlyAdded":false},
     {"id":"pdf100-tsf-jazz","name":"TSF Jazz","urls":["http://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"],"website":"https://www.tsfjazz.com/","content":"Caz; Fransızca","location":"Paris, Fransa","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_tsf-jazz.webp","newlyAdded":false},
     {"id":"pdf100-srf-3","name":"SRF 3","urls":["https://stream.srg-ssr.ch/m/drs3/aacp_32"],"website":"https://www.srf.ch/radio-srf-3","content":"Pop ve rock; Almanca","location":"Zürih, İsviçre","enabled":true,"logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/new_pdf100_srf-3.webp","newlyAdded":false},
