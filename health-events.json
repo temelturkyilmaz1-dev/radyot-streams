@@ -1420,5 +1420,23 @@
     "stationId": "radio-bob-woodstock",
     "name": "RADIO BOB! Woodstock",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-27T08:03:22Z",
+    "stationId": "radyo-kadirga",
+    "name": "Radyo Kadırga 96.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T08:03:22Z",
+    "stationId": "qmusic-90-s-00-s-64k-aac",
+    "name": "Qmusic 90's & 00's",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T08:03:22Z",
+    "stationId": "qmusic-nederland-aac-high",
+    "name": "QMUSIC NEDERLAND AAC HIGH",
+    "type": "offline"
   }
 ]

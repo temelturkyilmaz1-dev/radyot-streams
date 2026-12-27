@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **27.12.2026 04:55 (Türkiye saati)**
+Son güncelleme: **27.12.2026 11:03 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (145)
+## Şu anda yayını olmayanlar (148)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -66,6 +66,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Popland
 - Power FM
 - Q107 Toronto
+- Qmusic 90's & 00's
+- QMUSIC NEDERLAND AAC HIGH
 - Radar Lisboa 97.8
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
@@ -94,6 +96,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Gri
 - Radyo Hit Turkiye
 - Radyo İLEF
+- Radyo Kadırga 96.0
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
 - Radyo Slow Time
