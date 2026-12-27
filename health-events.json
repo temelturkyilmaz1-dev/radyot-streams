@@ -1456,5 +1456,17 @@
     "stationId": "qmusic-nederland-aac-high",
     "name": "QMUSIC NEDERLAND AAC HIGH",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-27T19:54:02Z",
+    "stationId": "rock-the-bones-radio",
+    "name": "Rock The Bones Radio",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-27T19:54:02Z",
+    "stationId": "new_aktif_fm_91_7",
+    "name": "Aktif FM 91.7",
+    "type": "recovered"
   }
 ]

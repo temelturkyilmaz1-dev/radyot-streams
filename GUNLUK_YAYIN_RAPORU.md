@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **27.12.2026 18:09 (Türkiye saati)**
+Son güncelleme: **27.12.2026 22:54 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -10,7 +10,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - 92.7 Mix FM
 - Actitud 100.9
 - AK Mega Radyo 88.5
-- Aktif FM 91.7
 - Akustikland
 - Amazing Radio
 - Andromeda FM
@@ -105,6 +104,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RIK Radio 1
 - RIK Radio 2
 - Rock FM İspanya
+- Rock The Bones Radio
 - Rockland
 - Rádio 80FM
 - Rádio Botaréu
@@ -154,11 +154,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (6)
+## Son 24 saatte yeniden çalışmaya başlayanlar (3)
 
+- Aktif FM 91.7
 - Qmusic 90's & 00's
-- Qmusic 90's & 00's
-- Qmusic BE
-- Qmusic Het Foute Uur
-- QMUSIC NEDERLAND AAC HIGH
 - QMUSIC NEDERLAND AAC HIGH
