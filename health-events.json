@@ -1480,5 +1480,11 @@
     "stationId": "buzz-fm-vanuatu-963",
     "name": "Buzz FM 96.3",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-28T11:40:59Z",
+    "stationId": "new_radio_glamorize",
+    "name": "Radio Glamorize",
+    "type": "recovered"
   }
 ]

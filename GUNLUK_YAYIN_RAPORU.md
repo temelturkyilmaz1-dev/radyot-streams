@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **28.12.2026 06:17 (Türkiye saati)**
+Son güncelleme: **28.12.2026 14:40 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (147)
+## Şu anda yayını olmayanlar (146)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -72,7 +72,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
-- Radio Glamorize
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -154,9 +153,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (4)
+## Son 24 saatte yeniden çalışmaya başlayanlar (5)
 
 - Aktif FM 91.7
 - Buzz FM 96.3
 - Qmusic 90's & 00's
 - QMUSIC NEDERLAND AAC HIGH
+- Radio Glamorize
