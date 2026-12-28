@@ -1,16 +1,15 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **27.12.2026 11:03 (Türkiye saati)**
+Son güncelleme: **28.12.2026 14:40 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (148)
+## Şu anda yayını olmayanlar (146)
 
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
 - AK Mega Radyo 88.5
-- Aktif FM 91.7
 - Akustikland
 - Amazing Radio
 - Andromeda FM
@@ -21,7 +20,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Babyland
 - Best FM
 - Bison 1660
-- Buzz FM 96.3
 - Cadena Roja
 - Classicland
 - Dada Radyo
@@ -49,6 +47,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Kral Pop
 - La Suprema 96.1
 - Latvijas Radio 1
+- loops radio
 - Láser Inglés 92.9
 - Main Character
 - Medya FM 94.0
@@ -66,8 +65,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Popland
 - Power FM
 - Q107 Toronto
-- Qmusic 90's & 00's
-- QMUSIC NEDERLAND AAC HIGH
 - Radar Lisboa 97.8
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
@@ -106,6 +103,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RIK Radio 1
 - RIK Radio 2
 - Rock FM İspanya
+- Rock The Bones Radio
 - Rockland
 - Rádio 80FM
 - Rádio Botaréu
@@ -155,15 +153,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (10)
+## Son 24 saatte yeniden çalışmaya başlayanlar (5)
 
-- Deepinradio
+- Aktif FM 91.7
+- Buzz FM 96.3
 - Qmusic 90's & 00's
-- Qmusic BE
-- Qmusic Het Foute Uur
 - QMUSIC NEDERLAND AAC HIGH
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
-- radiOrakel 99.3 FM
-- Sorgun FM 92.6
+- Radio Glamorize
