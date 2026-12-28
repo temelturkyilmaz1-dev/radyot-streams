@@ -1,5 +1,11 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Akan FM, Alevi Radyosu, Ay FM Denge Radyosu, Bamteli FM, Baran FM,
+  Viyana ağından 9 istasyon ve Danubius Media ağından 3 istasyon eklendi.
+- Yeni Eklenenler yalnızca bu 17 istasyonu içerir. Resmî logolar ve HTTPS
+  yayın adresleri doğrulandı. bTV Radio, Misket Radyo ve ViyanaFM Remix
+  doğrulanmış ses yanıtı alınamadığı için bu gruba alınmadı.
+
 - Alem FM Slow, Plaktan, Farabesk ve Atmosfer, resmî HTTPS akışları ve
   resmî kanal logolarıyla ayrı kayıtlar olarak eklendi.
 - Yeni Eklenenler yalnız bu dört istasyonu gösterir. Ana Alem FM kaydı

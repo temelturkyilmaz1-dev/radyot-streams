@@ -2,6 +2,228 @@
   "schemaVersion": 1,
   "stations": [
     {
+      "id": "akan-fm",
+      "name": "Akan FM",
+      "enabled": true,
+      "urls": [
+        "https://anadolu.liderhost.com.tr/8154/stream/"
+      ],
+      "website": "https://akanfm.com.tr/",
+      "content": "Türkçe karma müzik ve DJ programları",
+      "location": "Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/akan-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "alevi-radyosu",
+      "name": "Alevi Radyosu",
+      "enabled": true,
+      "urls": [
+        "https://alevifm.netradyo.tr/stream"
+      ],
+      "website": "https://www.aleviradyosu.com/",
+      "content": "Deyiş, türkü ve Alevi kültür programları",
+      "location": "Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alevi-radyosu.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "ay-fm-denge-100-5",
+      "name": "Ay FM Denge Radyosu 100.5",
+      "enabled": true,
+      "urls": [
+        "https://radyo.yayin.com.tr:5136/;"
+      ],
+      "website": "https://ayfm.com.tr/",
+      "content": "Türkçe karma müzik ve yerel programlar",
+      "location": "Aydın, Türkiye",
+      "frequency": "100.5 FM",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/ay-fm-denge-100-5.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "bamteli-fm",
+      "name": "Bamteli FM",
+      "enabled": true,
+      "urls": [
+        "https://radyoserver1.okeylisans.com:8234/;"
+      ],
+      "website": "https://www.bamtelifm.com/",
+      "content": "Türkçe pop, karma müzik ve DJ programları",
+      "location": "Malazgirt, Muş, Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/bamteli-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "baran-fm",
+      "name": "Baran FM",
+      "enabled": true,
+      "urls": [
+        "https://yayin.baranfm.com/8008/stream;"
+      ],
+      "website": "https://www.baranfm.com/",
+      "content": "Türkçe pop, arabesk ve karma müzik",
+      "location": "Türkiye",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/baran-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-fm",
+      "name": "Viyana FM",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/viyanafm/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe hit müzik",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "radyo-viyana",
+      "name": "Radyo Viyana",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/radyoviyana/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe karma müzik",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/radyo-viyana.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-fm-pop",
+      "name": "Viyana FM Pop",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/pop/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe pop",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-pop.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-fm-slow",
+      "name": "Viyana FM Slow",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/slow/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe slow müzik",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-slow.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-fm-90lar",
+      "name": "Viyana FM 90’lar",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/90lar/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "90’lar Türkçe hitleri ve nostalji",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-90lar.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-fm-turku",
+      "name": "Viyana FM Türkü",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/turku/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkü ve halk müziği",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-turku.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-cide-fm",
+      "name": "Cide FM",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/cidefm/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe karma müzik",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-cide-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-uskudar-fm",
+      "name": "Üsküdar FM",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/uskudarfm/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Türkçe karma müzik",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-uskudar-fm.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "viyana-radyo-semavi",
+      "name": "Radyo Semavi",
+      "enabled": true,
+      "urls": [
+        "https://radyo.viyanafm.at/semavi/stream"
+      ],
+      "website": "https://www.viyanafm.com/tr/radios/category/23/radyolar",
+      "content": "Tematik Türkçe yayın",
+      "location": "Viyana, Avusturya",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-radyo-semavi.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "youventus-radio",
+      "name": "Youventus Rádió",
+      "enabled": true,
+      "urls": [
+        "https://s2.audiostream.hu/juventus_192k"
+      ],
+      "website": "https://www.youventusradio.hu/",
+      "content": "Pop klasikleri ve chillout pop",
+      "location": "Budapeşte, Macaristan",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/youventus-radio.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "bdpst-rock",
+      "name": "BDPST ROCK",
+      "enabled": true,
+      "urls": [
+        "https://s2.audiostream.hu/bdpstrock_192k"
+      ],
+      "website": "https://www.bdpstrock.hu/",
+      "content": "Klasik ve güncel rock, Macarca",
+      "location": "Budapeşte, Macaristan",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/bdpst-rock.webp",
+      "newlyAdded": true
+    },
+    {
+      "id": "roxy-radio-hu",
+      "name": "Roxy Rádió",
+      "enabled": true,
+      "urls": [
+        "https://s2.audiostream.hu/roxy_192k"
+      ],
+      "website": "https://www.roxyradio.hu/",
+      "content": "Dans ve elektronik müzik",
+      "location": "Budapeşte, Macaristan",
+      "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/roxy-radio-hu.webp",
+      "newlyAdded": true
+    },
+    {
       "id": "alem-fm-slow",
       "name": "Alem FM Slow",
       "enabled": true,
@@ -12,7 +234,7 @@
       "content": "Slow müzik",
       "location": "İstanbul, Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-slow.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "alem-fm-plaktan",
@@ -25,7 +247,7 @@
       "content": "Plak ve nostalji seçkisi",
       "location": "İstanbul, Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-plaktan.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "alem-fm-farabesk",
@@ -38,7 +260,7 @@
       "content": "Arabesk müzik",
       "location": "İstanbul, Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-farabesk.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "alem-fm-atmosfer",
@@ -51,7 +273,7 @@
       "content": "Atmosfer temalı müzik seçkisi",
       "location": "İstanbul, Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alem-fm-atmosfer.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "smoothjazz-global",
