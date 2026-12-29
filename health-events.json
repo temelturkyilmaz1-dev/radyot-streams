@@ -1522,5 +1522,29 @@
     "stationId": "radio-bob-woodstock",
     "name": "RADIO BOB! Woodstock",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T04:08:07Z",
+    "stationId": "new_100_greatest_heavy_metal",
+    "name": "100 Greatest Heavy Metal",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-29T04:08:07Z",
+    "stationId": "new_100_greatest_jazz_lounge_bar",
+    "name": "100 Greatest Jazz Lounge Bar",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-29T04:08:07Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T04:08:07Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "offline"
   }
 ]
