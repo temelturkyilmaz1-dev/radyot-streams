@@ -1,5 +1,7 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Bu gruptaki 21 logo depoya alındı ve katalog adresleri Cloudflare logo yollarına geçirildi.
+
 - Pure Classix Radio ve Radyo Kocatepe eklendi. Canlı yayın uçları yayıncıların durum sayfalarından doğrulandı.
 
 - Ortak kataloğa 18 yeni radyo eklendi. Borusan Klasik eski yayın olarak kataloğa geri alındı.
