@@ -1,5 +1,11 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Pure Classix Radio ve Radyo Kocatepe eklendi. Canlı yayın uçları yayıncıların durum sayfalarından doğrulandı.
+
+- Ortak kataloğa 18 yeni radyo eklendi. Borusan Klasik eski yayın olarak kataloğa geri alındı.
+- Yunus FM, mevcut Radyo Desibel 94.0 kaydının önceki adı olduğu için ikinci kayıt oluşturulmadı.
+- Kralım FM logosu, yayın adresiyle eşleşen radyo rehberinden alındı. Yayın adresleri ses açılmadan HTTP başlıklarıyla kontrol edildi.
+
 - Radyo Semavi kullanıcı isteğiyle pasife alındı ve Yeni Eklenenler'den çıkarıldı.
   Son grupta 16 aktif istasyon kaldı.
 

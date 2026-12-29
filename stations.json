@@ -12,7 +12,7 @@
       "content": "Türkçe karma müzik ve DJ programları",
       "location": "Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/akan-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "alevi-radyosu",
@@ -25,7 +25,7 @@
       "content": "Deyiş, türkü ve Alevi kültür programları",
       "location": "Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/alevi-radyosu.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "ay-fm-denge-100-5",
@@ -39,7 +39,7 @@
       "location": "Aydın, Türkiye",
       "frequency": "100.5 FM",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/ay-fm-denge-100-5.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "bamteli-fm",
@@ -52,7 +52,7 @@
       "content": "Türkçe pop, karma müzik ve DJ programları",
       "location": "Malazgirt, Muş, Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/bamteli-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "baran-fm",
@@ -65,7 +65,7 @@
       "content": "Türkçe pop, arabesk ve karma müzik",
       "location": "Türkiye",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/baran-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-fm",
@@ -78,7 +78,7 @@
       "content": "Türkçe hit müzik",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "radyo-viyana",
@@ -91,7 +91,7 @@
       "content": "Türkçe karma müzik",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/radyo-viyana.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-fm-pop",
@@ -104,7 +104,7 @@
       "content": "Türkçe pop",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-pop.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-fm-slow",
@@ -117,7 +117,7 @@
       "content": "Türkçe slow müzik",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-slow.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-fm-90lar",
@@ -130,7 +130,7 @@
       "content": "90’lar Türkçe hitleri ve nostalji",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-90lar.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-fm-turku",
@@ -143,7 +143,7 @@
       "content": "Türkü ve halk müziği",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-fm-turku.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-cide-fm",
@@ -156,7 +156,7 @@
       "content": "Türkçe karma müzik",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-cide-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-uskudar-fm",
@@ -169,7 +169,7 @@
       "content": "Türkçe karma müzik",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-uskudar-fm.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "viyana-radyo-semavi",
@@ -195,7 +195,7 @@
       "content": "Pop klasikleri ve chillout pop",
       "location": "Budapeşte, Macaristan",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/youventus-radio.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "bdpst-rock",
@@ -208,7 +208,7 @@
       "content": "Klasik ve güncel rock, Macarca",
       "location": "Budapeşte, Macaristan",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/bdpst-rock.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "roxy-radio-hu",
@@ -221,7 +221,7 @@
       "content": "Dans ve elektronik müzik",
       "location": "Budapeşte, Macaristan",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/roxy-radio-hu.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "alem-fm-slow",
@@ -21944,7 +21944,28 @@
     {"id":"new_radyo_bro_91_8","name":"Radyo BRO 91.8","enabled":true,"urls":["https://sslyayin.radyoyayini.com:7009/;"],"website":"https://www.radyobro.com.tr/","content":"Türkçe pop, rap ve R&B","location":"İzmir, Türkiye","frequency":"91.8 FM; Denizli 98.1 FM","logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/radyo_bro.webp","newlyAdded":false},
     {"id":"new_radio_port_105_3","name":"Radio Port 105.3","enabled":true,"urls":["http://yayin.turkhosted.com/radioport/;"],"website":"https://www.radioport.com.tr/","content":"Yabancı pop, dance, R&B ve güncel hitler","location":"İzmir, Türkiye","frequency":"105.3 FM","logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/radio_port.webp","newlyAdded":false},
     {"id":"new_tekirdag_armoni_fm_103_5","name":"Tekirdağ Armoni FM 103.5","enabled":true,"urls":["https://armonifm.tr/proxy.php"],"website":"https://armonifm.tr/","content":"Pop ve karışık müzik","location":"Süleymanpaşa, Tekirdağ, Türkiye","frequency":"103.5 FM","logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/tekirdag_armoni_fm.webp","newlyAdded":false},
-    {"id":"new_kent_deha_radyo_103_5","name":"Kent Deha Radyo 103.5","enabled":true,"urls":["https://ip1.ozelip.com/8026/stream"],"website":"https://www.kentdeha.com.tr/","content":"Türkçe pop, 90’lar ve yerel haberler","location":"Pamukkale, Denizli, Türkiye","frequency":"103.5 FM","logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/kent_deha_radyo.webp","newlyAdded":false}
+    {"id":"new_kent_deha_radyo_103_5","name":"Kent Deha Radyo 103.5","enabled":true,"urls":["https://ip1.ozelip.com/8026/stream"],"website":"https://www.kentdeha.com.tr/","content":"Türkçe pop, 90’lar ve yerel haberler","location":"Pamukkale, Denizli, Türkiye","frequency":"103.5 FM","logo":"https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/kent_deha_radyo.webp","newlyAdded":false},
+    {"id":"efr12-radio","name":"EFR12 Radio","urls":["https://listen.radioking.com/radio/151768/stream/192217"],"website":"https://www.efr12.com/radio/","content":"Eurovision şarkıları ve Avrupa pop müziği","location":"Fransa","enabled":true,"logo":"https://www.efr12.com/radio/wp-content/uploads/2019/10/cropped-logo-icone-512-efr12-192x192.png","newlyAdded":true},
+    {"id":"eruh-fm","name":"Eruh FM","urls":["https://yayin.eruhfm.com:9056/stream"],"website":"https://www.eruhfm.com/","content":"Kürtçe müzik ve yerel yayın","location":"Eruh, Siirt, Türkiye","enabled":true,"logo":"https://www.eruhfm.com/uploads/brand/20260926212409-5bc6f49ea0c8.png","newlyAdded":true},
+    {"id":"fm-zade","name":"FM Zade","urls":["https://oyunzade.yayin.com.tr/stream"],"website":"https://www.fmzade.com/","content":"Türkçe müzik","location":"Türkiye","enabled":true,"logo":"https://www.fmzade.com/wp-content/uploads/2025/03/FMZADELOGO.png","newlyAdded":true},
+    {"id":"gokdere-fm","name":"Gökdere FM","urls":["https://ip157.ozelip.com:8012/stream"],"website":"https://www.gokderefm.com/","content":"Yerel radyo","location":"Isparta, Türkiye","enabled":true,"logo":"https://www.gokderefm.com/uploads/logo/IMG-20261128-WA0000.jpg","newlyAdded":true},
+    {"id":"icel-fm","name":"İçel FM","urls":["https://tr2.socialsmart.tv/tepemedya/icelfm/icecast.audio"],"website":"https://icelfm.com/","content":"Yerel radyo","location":"Mersin, Türkiye","frequency":"95.0 FM","enabled":true,"logo":"https://icelfm.com/assets/images/logo.png","newlyAdded":true},
+    {"id":"jam-fm-k-pop","name":"JAM FM K-Pop","urls":["https://rtlberlin.streamabc.net/rtlb-jamfmkpop-mp3-128-8582229"],"website":"https://www.jam.fm/channel/k-pop","content":"K-Pop","location":"Berlin, Almanya","enabled":true,"logo":"https://static.jam.fm/img/239/267087/379000/o/480/480/image.png","newlyAdded":true},
+    {"id":"kralim-fm","name":"Kralım FM","urls":["https://dinle.kralimfm.com/7890/stream"],"website":"https://www.kralimfm.com/","content":"Türkçe müzik","location":"Kars, Türkiye","enabled":true,"newlyAdded":true,"frequency":"99.3 FM","logo":"https://www.radyosever.com/wp-content/uploads/2026/06/kars-kralim-fm-dinle.jpg"},
+    {"id":"kibris-sim-radyo","name":"Sim Radyo","urls":["http://88.255.211.12:8000/stream.mp3"],"website":"https://simradyo.com/","content":"Müzik ve yerel programlar","location":"Kıbrıs","frequency":"98.6 FM","enabled":true,"logo":"https://www.simradyo.com/simdinle.png","newlyAdded":true},
+    {"id":"kelebek-fm","name":"Kelebek FM","urls":["https://radyoserver3.okeylisans.com/9860/stream"],"website":"https://www.kelebekfm.net/","content":"Müzik ve sohbet","location":"Türkiye","enabled":true,"logo":"https://www.kelebekfm.net/wp-content/uploads/2022/04/logo.png","newlyAdded":true},
+    {"id":"med-radyo","name":"Med Radyo","urls":["https://medradyo.kesintisizyayin.com:8062/;"],"website":"https://www.medradyo.org/","content":"Kürtçe müzik, kültür ve sanat","location":"Türkiye","enabled":true,"logo":"https://www.medradyo.org/uploads/logo/medradyo.png","newlyAdded":true},
+    {"id":"radio-ultra-bulgaria","name":"Radio Ultra","urls":["http://88.80.96.25:8020/;"],"website":"https://radioultra.bg/","content":"Modern Bulgar folk müziği ve güncel hitler","location":"Pernik, Bulgaristan","enabled":true,"logo":"https://radioultra.bg/assets/images/pwa-icon-192.png","newlyAdded":true},
+    {"id":"radyo-kirlangic","name":"Radyo Kırlangıç","urls":["https://radyokirlangic.ozelip.com/9952/stream"],"website":"https://radyokirlangic.net/","content":"Arabesk ve türkü","location":"Kırıkkale, Türkiye","enabled":true,"logo":"https://www.radyoburada.com/logo/1837.webp","newlyAdded":true},
+    {"id":"eray-fm","name":"Eray FM","urls":["https://erayfm.ozelip.com:8072/stream"],"website":"https://erayfm.com/","content":"Türkçe müzik","location":"Türkiye","frequency":"94.0 FM","enabled":true,"logo":"https://erayfm.com/uploads/logo/erayfm_3_1.png","newlyAdded":true},
+    {"id":"radyo-sembol","name":"Radyo Sembol","urls":["https://radyosembol.ozelip.com:8022/;"],"website":"https://radyosembol.com/","content":"Yerel radyo","location":"Türkiye","enabled":true,"logo":"https://radyosembol.com/uploads/logo/sembol.png","newlyAdded":true},
+    {"id":"sole-karnaval","name":"Sole","urls":["https://playerservices.streamtheworld.com/api/livestream-redirect/SOLEAAC.aac"],"website":"https://karnaval.com/radyolar/sole","content":"Akdeniz müziği","location":"Türkiye","enabled":true,"logo":"https://mediacdns.karnaval.com/media/station_media/42/logos/android_default_logo.png?v=311024112337","newlyAdded":true},
+    {"id":"borusan-klasik","name":"Borusan Klasik","urls":["https://playerservices.streamtheworld.com/api/livestream-redirect/BORUSAN_KLASIKAAC.aac"],"website":"https://karnaval.com/radyolar/borusanklasik","content":"Klasik müzik","location":"Türkiye","enabled":true,"logo":"https://mediacdns.karnaval.com/media/station_media/11/logos/android_default_logo.png?v=241023095309","newlyAdded":false},
+    {"id":"rock-station-karnaval","name":"Rock Station","urls":["https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATIONAAC.aac"],"website":"https://karnaval.com/radyolar/rockstation","content":"Rock müzik","location":"Türkiye","enabled":true,"logo":"https://mediacdns.karnaval.com/media/station_media/106/logos/android_default_logo.png?v=061217034628","newlyAdded":true},
+    {"id":"radyo-cadde-turk","name":"Radyo Cadde Türk","urls":["https://sslyayin.radyoyayini.com:7118/;stream.mp3"],"website":"https://www.radyocaddeturk.biz/","content":"Türkçe müzik ve yerel yayın","location":"Kırşehir, Türkiye","frequency":"99.9 FM","enabled":true,"logo":"https://www.radyocaddeturk.biz/assets/cadde-logo-999.webp","newlyAdded":true},
+    {"id":"radyo-cagri-vezirkopru","name":"Radyo Çağrı","urls":["https://anadolu.liderhost.com.tr/8120/stream"],"website":"https://www.radyocagri.com.tr/","content":"Yerel radyo","location":"Vezirköprü, Samsun, Türkiye","enabled":true,"logo":"https://www.radyocagri.com.tr/logo.jpg","newlyAdded":true},
+    {"id":"pure-classix-radio","name":"Pure Classix Radio","urls":["https://mscp4.live-streams.nl:8142/live.mp3"],"website":"https://www.pureclassics.nl/","content":"60’lar, 70’ler ve 80’ler klasikleri","location":"Hollanda","enabled":true,"logo":"https://pureclassics.nl/pure-classix-square-v23.png","newlyAdded":true},
+    {"id":"radyo-kocatepe","name":"Radyo Kocatepe","urls":["https://radyo.aku.edu.tr/radyo"],"website":"https://radyokocatepe.aku.edu.tr/","content":"Üniversite radyosu, müzik ve kampüs programları","location":"Afyonkarahisar, Türkiye","enabled":true,"logo":"https://radyokocatepe.aku.edu.tr/wp-content/uploads/sites/49/2025/04/radyokocatepelogo.png","newlyAdded":true}
   ],
   "catalogPolicy": {
     "workingStreamRequired": true,
