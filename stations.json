@@ -174,7 +174,7 @@
     {
       "id": "viyana-radyo-semavi",
       "name": "Radyo Semavi",
-      "enabled": true,
+      "enabled": false,
       "urls": [
         "https://radyo.viyanafm.at/semavi/stream"
       ],
@@ -182,7 +182,7 @@
       "content": "Tematik Türkçe yayın",
       "location": "Viyana, Avusturya",
       "logo": "https://autumn-sun-8d69.temel-turkyilmaz1.workers.dev/logos/viyana-radyo-semavi.webp",
-      "newlyAdded": true
+      "newlyAdded": false
     },
     {
       "id": "youventus-radio",

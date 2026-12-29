@@ -1,5 +1,8 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Radyo Semavi kullanıcı isteğiyle pasife alındı ve Yeni Eklenenler'den çıkarıldı.
+  Son grupta 16 aktif istasyon kaldı.
+
 - Akan FM, Alevi Radyosu, Ay FM Denge Radyosu, Bamteli FM, Baran FM,
   Viyana ağından 9 istasyon ve Danubius Media ağından 3 istasyon eklendi.
 - Yeni Eklenenler yalnızca bu 17 istasyonu içerir. Resmî logolar ve HTTPS
