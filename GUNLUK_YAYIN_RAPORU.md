@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **29.12.2026 15:40 (Türkiye saati)**
+Son güncelleme: **29.12.2026 23:30 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -42,6 +42,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Jazzland
+- Jest FM 106.0
 - Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
@@ -54,7 +55,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
-- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -66,10 +66,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
+- Radio 101
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
-- Radio Glamorize
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -151,13 +151,15 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (8)
+## Son 24 saatte yeniden çalışmaya başlayanlar (10)
 
 - 100 Greatest Heavy Metal
 - 100 Greatest Jazz Lounge Bar
 - Mercan FM 101.5
+- Müzik Habercisi
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
+- Radio Glamorize
 - radiOrakel 99.3 FM
 - Rock The Bones Radio

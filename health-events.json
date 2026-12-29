@@ -1570,5 +1570,29 @@
     "stationId": "new_radio_glamorize",
     "name": "Radio Glamorize",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "jest-fm-1060",
+    "name": "Jest FM 106.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "new_radio_glamorize",
+    "name": "Radio Glamorize",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "radio-101-croatia",
+    "name": "Radio 101",
+    "type": "offline"
   }
 ]
