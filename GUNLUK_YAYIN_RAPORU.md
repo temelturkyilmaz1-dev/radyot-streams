@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **28.12.2026 14:40 (Türkiye saati)**
+Son güncelleme: **29.12.2026 15:40 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (146)
+## Şu anda yayını olmayanlar (144)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -51,10 +51,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Láser Inglés 92.9
 - Main Character
 - Medya FM 94.0
-- Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
+- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -66,12 +66,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
+- Radio Glamorize
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -83,7 +81,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
-- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -92,18 +89,19 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Clas
 - Radyo Gri
 - Radyo Hit Turkiye
+- Radyo Horoz 105.0
 - Radyo İLEF
 - Radyo Kadırga 96.0
 - Radyo Ki 94.9
 - Radyo Kuzey Ege 90.0
 - Radyo Slow Time
 - Radyo Soma FM
+- Radyo Tezene
 - Real FM 97.8
 - RES FM
 - RIK Radio 1
 - RIK Radio 2
 - Rock FM İspanya
-- Rock The Bones Radio
 - Rockland
 - Rádio 80FM
 - Rádio Botaréu
@@ -153,10 +151,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (5)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
-- Aktif FM 91.7
-- Buzz FM 96.3
-- Qmusic 90's & 00's
-- QMUSIC NEDERLAND AAC HIGH
-- Radio Glamorize
+- 100 Greatest Heavy Metal
+- 100 Greatest Jazz Lounge Bar
+- Mercan FM 101.5
+- RADIO BOB! Symphonic Metal
+- RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
+- radiOrakel 99.3 FM
+- Rock The Bones Radio
