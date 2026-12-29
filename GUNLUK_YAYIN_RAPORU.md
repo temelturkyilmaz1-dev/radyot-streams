@@ -1,13 +1,11 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **29.12.2026 07:08 (Türkiye saati)**
+Son güncelleme: **29.12.2026 15:40 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
 ## Şu anda yayını olmayanlar (144)
 
-- 100 Greatest Heavy Metal
-- 100 Greatest Jazz Lounge Bar
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
@@ -56,6 +54,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
+- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -70,6 +69,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
+- Radio Glamorize
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -151,12 +151,13 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (7)
+## Son 24 saatte yeniden çalışmaya başlayanlar (8)
 
+- 100 Greatest Heavy Metal
+- 100 Greatest Jazz Lounge Bar
 - Mercan FM 101.5
 - RADIO BOB! Symphonic Metal
 - RADIO BOB! Women Of Rock
 - RADIO BOB! Woodstock
-- Radio Glamorize
 - radiOrakel 99.3 FM
 - Rock The Bones Radio
