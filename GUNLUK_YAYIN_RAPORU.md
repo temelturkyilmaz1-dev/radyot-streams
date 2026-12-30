@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **29.12.2026 23:30 (Türkiye saati)**
+Son güncelleme: **30.12.2026 04:36 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (144)
+## Şu anda yayını olmayanlar (145)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -81,6 +81,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
+- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
@@ -151,15 +152,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (10)
+## Son 24 saatte yeniden çalışmaya başlayanlar (5)
 
 - 100 Greatest Heavy Metal
 - 100 Greatest Jazz Lounge Bar
-- Mercan FM 101.5
 - Müzik Habercisi
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
 - Radio Glamorize
 - radiOrakel 99.3 FM
-- Rock The Bones Radio

@@ -1594,5 +1594,11 @@
     "stationId": "radio-101-croatia",
     "name": "Radio 101",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-30T01:36:04Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
   }
 ]
