@@ -1636,5 +1636,35 @@
     "stationId": "radyo-hiras-90-8",
     "name": "Radyo Hiraş 90.8",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "q107-toronto",
+    "name": "Q107 Toronto",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "jest-fm-1060",
+    "name": "Jest FM 106.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-101-croatia",
+    "name": "Radio 101",
+    "type": "recovered"
   }
 ]
