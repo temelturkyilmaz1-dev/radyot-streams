@@ -1,5 +1,7 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Radyo Deniz, yayın olmadığı için kullanıcı isteğiyle pasife alındı ve Yeni Eklenenler’den çıkarıldı.
+
 - Radyo 39 kaydı, kimliği korunarak Radyo Free 104.9 adı, HTTPS yayını ve kullanıcının verdiği Cloudflare logo kaynağıyla güncellendi.
 
 - Radyo Duman ve Radyo Akademi, kullanıcı tarafından verilen logolar ve doğrulanan yayın adresleriyle eklendi.
