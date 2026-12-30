@@ -1,5 +1,12 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Radyo 39 kaydı, kimliği korunarak Radyo Free 104.9 adı, HTTPS yayını ve kullanıcının verdiği Cloudflare logo kaynağıyla güncellendi.
+
+- Radyo Duman ve Radyo Akademi, kullanıcı tarafından verilen logolar ve doğrulanan yayın adresleriyle eklendi.
+
+- Kullanıcının toplu listesinden 74 yayın, doğrulanan yayın adresleri ve yerel logo kaynaklarıyla eklendi.
+- Radyo Yol’un web adresi eklendi ve yayın merkezi Almanya olarak düzeltildi.
+
 - Boombox Xtra, resmî yayın adresi ve logosuyla ortak kataloğa eklendi.
 
 - Bu gruptaki 21 logo depoya alındı ve katalog adresleri Cloudflare logo yollarına geçirildi.
