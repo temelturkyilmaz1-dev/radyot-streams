@@ -1570,5 +1570,71 @@
     "stationId": "new_radio_glamorize",
     "name": "Radio Glamorize",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "jest-fm-1060",
+    "name": "Jest FM 106.0",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "muzik-habercisi",
+    "name": "Müzik Habercisi",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "new_radio_glamorize",
+    "name": "Radio Glamorize",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-29T20:30:42Z",
+    "stationId": "radio-101-croatia",
+    "name": "Radio 101",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T01:36:04Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "viyana-radyo-semavi",
+    "name": "Radyo Semavi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "clasica-rock",
+    "name": "ClásicaRock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radyo-kocatepe",
+    "name": "Radyo Kocatepe",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T16:31:45Z",
+    "stationId": "radyo-hiras-90-8",
+    "name": "Radyo Hiraş 90.8",
+    "type": "offline"
   }
 ]

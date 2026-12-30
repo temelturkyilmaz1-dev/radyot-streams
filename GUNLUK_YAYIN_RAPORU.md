@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **29.12.2026 15:40 (Türkiye saati)**
+Son güncelleme: **30.12.2026 19:31 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (144)
+## Şu anda yayını olmayanlar (147)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -22,6 +22,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Bison 1660
 - Cadena Roja
 - Classicland
+- ClásicaRock
 - Dada Radyo
 - dinamo.fm legacy
 - Discoland
@@ -42,6 +43,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Jazzland
+- Jest FM 106.0
 - Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
@@ -54,7 +56,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
-- Müzik Habercisi
 - Napa Radio 106.3
 - Nostaljinin Sesi
 - NPO Radio 6 Soul & Jazz
@@ -66,10 +67,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
+- Radio 101
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
-- Radio Glamorize
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -88,12 +89,14 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Anadolu
 - Radyo Clas
 - Radyo Gri
+- Radyo Hiraş 90.8
 - Radyo Hit Turkiye
-- Radyo Horoz 105.0
 - Radyo İLEF
 - Radyo Kadırga 96.0
 - Radyo Ki 94.9
+- Radyo Kocatepe
 - Radyo Kuzey Ege 90.0
+- Radyo Semavi
 - Radyo Slow Time
 - Radyo Soma FM
 - Radyo Tezene
@@ -151,13 +154,9 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (8)
+## Son 24 saatte yeniden çalışmaya başlayanlar (4)
 
-- 100 Greatest Heavy Metal
-- 100 Greatest Jazz Lounge Bar
-- Mercan FM 101.5
-- RADIO BOB! Symphonic Metal
-- RADIO BOB! Women Of Rock
-- RADIO BOB! Woodstock
+- Müzik Habercisi
+- Radio Glamorize
 - radiOrakel 99.3 FM
-- Rock The Bones Radio
+- Radyo Horoz 105.0
