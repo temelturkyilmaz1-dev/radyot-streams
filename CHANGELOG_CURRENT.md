@@ -1,5 +1,7 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Boombox Xtra, resmî yayın adresi ve logosuyla ortak kataloğa eklendi.
+
 - Bu gruptaki 21 logo depoya alındı ve katalog adresleri Cloudflare logo yollarına geçirildi.
 
 - Pure Classix Radio ve Radyo Kocatepe eklendi. Canlı yayın uçları yayıncıların durum sayfalarından doğrulandı.
