@@ -1600,5 +1600,35 @@
     "stationId": "radiorakel-993",
     "name": "radiOrakel 99.3 FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "viyana-radyo-semavi",
+    "name": "Radyo Semavi",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "clasica-rock",
+    "name": "ClásicaRock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radyo-horoz-105",
+    "name": "Radyo Horoz 105.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T08:36:52Z",
+    "stationId": "radyo-kocatepe",
+    "name": "Radyo Kocatepe",
+    "type": "offline"
   }
 ]
