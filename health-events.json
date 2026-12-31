@@ -1696,5 +1696,29 @@
     "stationId": "radyo-gol",
     "name": "Radyo Gol",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "2air-fm-107-9",
+    "name": "2AIR FM 107.9",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "q107-toronto",
+    "name": "Q107 Toronto",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "radio-furgoncino",
+    "name": "Radio Furgoncino",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "dedikodu-fm",
+    "name": "Dedikodu FM",
+    "type": "offline"
   }
 ]
