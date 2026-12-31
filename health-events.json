@@ -1720,5 +1720,17 @@
     "stationId": "dedikodu-fm",
     "name": "Dedikodu FM",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-31T23:43:06Z",
+    "stationId": "2air-fm-107-9",
+    "name": "2AIR FM 107.9",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T23:43:06Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
   }
 ]

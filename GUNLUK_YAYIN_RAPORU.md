@@ -1,12 +1,11 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **31.12.2026 21:08 (Türkiye saati)**
+Son güncelleme: **01.01.2027 02:43 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (153)
+## Şu anda yayını olmayanlar (151)
 
-- 2AIR FM 107.9
 - 40ROCK Radio
 - 92.7 Mix FM
 - Actitud 100.9
@@ -69,7 +68,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -160,9 +158,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (4)
+## Son 24 saatte yeniden çalışmaya başlayanlar (3)
 
-- Jest FM 106.0
-- Q107 Toronto
-- Radio 101
+- 2AIR FM 107.9
 - RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
