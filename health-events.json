@@ -1678,5 +1678,23 @@
     "stationId": "radyo-sembol",
     "name": "Radyo Sembol",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radyo-deniz",
+    "name": "Radyo Deniz",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radyo-gol",
+    "name": "Radyo Gol",
+    "type": "offline"
   }
 ]
