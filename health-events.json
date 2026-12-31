@@ -1666,5 +1666,17 @@
     "stationId": "radio-101-croatia",
     "name": "Radio 101",
     "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T03:04:17Z",
+    "stationId": "bursada-bugun-radyo",
+    "name": "Bursa’da Bugün Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T03:04:17Z",
+    "stationId": "radyo-sembol",
+    "name": "Radyo Sembol",
+    "type": "offline"
   }
 ]

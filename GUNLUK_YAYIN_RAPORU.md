@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **31.12.2026 01:28 (Türkiye saati)**
+Son güncelleme: **31.12.2026 06:04 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (146)
+## Şu anda yayını olmayanlar (148)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -20,6 +20,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Babyland
 - Best FM
 - Bison 1660
+- Bursa’da Bugün Radyo
 - Cadena Roja
 - Classicland
 - ClásicaRock
@@ -96,6 +97,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Kocatepe
 - Radyo Kuzey Ege 90.0
 - Radyo Semavi
+- Radyo Sembol
 - Radyo Slow Time
 - Radyo Soma FM
 - Radyo Tezene
