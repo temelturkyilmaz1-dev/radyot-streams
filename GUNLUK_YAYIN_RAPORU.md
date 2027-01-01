@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **01.01.2027 02:43 (Türkiye saati)**
+Son güncelleme: **01.01.2027 07:04 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (151)
+## Şu anda yayını olmayanlar (153)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -53,6 +53,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - loops radio
 - Láser Inglés 92.9
 - Main Character
+- Mavi FM Türkiye
 - Medya FM 94.0
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
@@ -86,6 +87,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
+- Radyo Aktif Bursa 92.6
 - Radyo Aktif FM Kütahya
 - Radyo Anadolu
 - Radyo Clas
