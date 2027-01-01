@@ -1,5 +1,7 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Dört güncellenen radyo logosunun adresi tarayıcı önbelleği için sürümlendirildi.
+
 - Kahramanmaraş Sultan Radyo 93.2 logosu kullanıcının gönderdiği görselle değiştirildi.
 
 - Tarsus FM, Tur FM ve Tozlu Raflar FM logoları kullanıcının gönderdiği görsellerle değiştirildi.
