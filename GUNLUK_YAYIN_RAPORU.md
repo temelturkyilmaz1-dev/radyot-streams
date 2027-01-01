@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **30.12.2026 19:31 (Türkiye saati)**
+Son güncelleme: **01.01.2027 15:55 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (147)
+## Şu anda yayını olmayanlar (154)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -20,10 +20,12 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Babyland
 - Best FM
 - Bison 1660
+- Bursa’da Bugün Radyo
 - Cadena Roja
 - Classicland
 - ClásicaRock
 - Dada Radyo
+- Dedikodu FM
 - dinamo.fm legacy
 - Discoland
 - DJ International
@@ -43,7 +45,6 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Klasik
 - İTÜ Radyosu Rock
 - Jazzland
-- Jest FM 106.0
 - Karma Türk 90.0
 - KCRW Eclectic24
 - Kral Pop
@@ -52,6 +53,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - loops radio
 - Láser Inglés 92.9
 - Main Character
+- Mavi FM Türkiye
 - Medya FM 94.0
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
@@ -67,10 +69,10 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
-- Radio 101
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
+- Radio Furgoncino
 - Radio Harmonie
 - Radio Horizontes Sucre
 - Radio Huanta 2000
@@ -82,12 +84,16 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radio Puls Luxembourg
 - Radio RaBe
 - Radio Roma Sound
+- radiOrakel 99.3 FM
 - RadioTEDU AI English
 - RadioTEDU AI Français
 - Radyo 2000
+- Radyo Aktif Bursa 92.6
 - Radyo Aktif FM Kütahya
 - Radyo Anadolu
 - Radyo Clas
+- Radyo Deniz
+- Radyo Gol
 - Radyo Gri
 - Radyo Hiraş 90.8
 - Radyo Hit Turkiye
@@ -97,6 +103,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Kocatepe
 - Radyo Kuzey Ege 90.0
 - Radyo Semavi
+- Radyo Sembol
 - Radyo Slow Time
 - Radyo Soma FM
 - Radyo Tezene
@@ -154,9 +161,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Yeni Radyo “Her An Yeni”
 - Zenland
 
-## Son 24 saatte yeniden çalışmaya başlayanlar (4)
+## Son 24 saatte yeniden çalışmaya başlayanlar (2)
 
-- Müzik Habercisi
-- Radio Glamorize
-- radiOrakel 99.3 FM
-- Radyo Horoz 105.0
+- 2AIR FM 107.9
+- RADIO BOB! Woodstock

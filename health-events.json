@@ -1636,5 +1636,119 @@
     "stationId": "radyo-hiras-90-8",
     "name": "Radyo Hiraş 90.8",
     "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "q107-toronto",
+    "name": "Q107 Toronto",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "jest-fm-1060",
+    "name": "Jest FM 106.0",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-30T22:28:10Z",
+    "stationId": "radio-101-croatia",
+    "name": "Radio 101",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T03:04:17Z",
+    "stationId": "bursada-bugun-radyo",
+    "name": "Bursa’da Bugün Radyo",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T03:04:17Z",
+    "stationId": "radyo-sembol",
+    "name": "Radyo Sembol",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radyo-deniz",
+    "name": "Radyo Deniz",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T10:28:10Z",
+    "stationId": "radyo-gol",
+    "name": "Radyo Gol",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "2air-fm-107-9",
+    "name": "2AIR FM 107.9",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "q107-toronto",
+    "name": "Q107 Toronto",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "radio-furgoncino",
+    "name": "Radio Furgoncino",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T18:08:55Z",
+    "stationId": "dedikodu-fm",
+    "name": "Dedikodu FM",
+    "type": "offline"
+  },
+  {
+    "at": "2026-12-31T23:43:06Z",
+    "stationId": "2air-fm-107-9",
+    "name": "2AIR FM 107.9",
+    "type": "recovered"
+  },
+  {
+    "at": "2026-12-31T23:43:06Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "recovered"
+  },
+  {
+    "at": "2027-01-01T04:04:38Z",
+    "stationId": "radyo-aktif-bursa",
+    "name": "Radyo Aktif Bursa 92.6",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-01T04:04:38Z",
+    "stationId": "mavi-fm-turkiye",
+    "name": "Mavi FM Türkiye",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-01T12:55:23Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
   }
 ]
