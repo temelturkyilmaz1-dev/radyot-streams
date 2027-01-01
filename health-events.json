@@ -1744,5 +1744,11 @@
     "stationId": "mavi-fm-turkiye",
     "name": "Mavi FM Türkiye",
     "type": "offline"
+  },
+  {
+    "at": "2027-01-01T12:55:23Z",
+    "stationId": "radiorakel-993",
+    "name": "radiOrakel 99.3 FM",
+    "type": "offline"
   }
 ]
