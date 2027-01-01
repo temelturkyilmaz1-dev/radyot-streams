@@ -1,5 +1,8 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Yeni toplu listeden 44 radyo eklendi. Ulusal Radyo’nun 16 kanalı yayıncının ortak logosunu kullanır.
+- MexaLounge, Nostalgie France, NRK P3, Slow Türk ve Radyo Vokal web adresleri güncellendi.
+
 - Radyo Deniz, yayın olmadığı için kullanıcı isteğiyle pasife alındı ve Yeni Eklenenler’den çıkarıldı.
 
 - Radyo 39 kaydı, kimliği korunarak Radyo Free 104.9 adı, HTTPS yayını ve kullanıcının verdiği Cloudflare logo kaynağıyla güncellendi.
