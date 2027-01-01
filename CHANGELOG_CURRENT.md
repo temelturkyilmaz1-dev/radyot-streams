@@ -1,5 +1,9 @@
 # Henüz paketlenmemiş değişiklikler
 
+- Kahramanmaraş Sultan Radyo 93.2 logosu kullanıcının gönderdiği görselle değiştirildi.
+
+- Tarsus FM, Tur FM ve Tozlu Raflar FM logoları kullanıcının gönderdiği görsellerle değiştirildi.
+
 - Yeni toplu listeden 44 radyo eklendi. Ulusal Radyo’nun 16 kanalı yayıncının ortak logosunu kullanır.
 - MexaLounge, Nostalgie France, NRK P3, Slow Türk ve Radyo Vokal web adresleri güncellendi.
 
