@@ -1,6 +1,6 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **01.01.2027 15:55 (Türkiye saati)**
+Son güncelleme: **02.01.2027 04:40 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
@@ -69,6 +69,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Power FM
 - Q107 Toronto
 - Radar Lisboa 97.8
+- RADIO BOB! Women Of Rock
+- RADIO BOB! Woodstock
 - Radio Boofi Classic
 - Radio Corazón
 - Radio ERBOL 100.9
@@ -103,10 +105,8 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Radyo Kocatepe
 - Radyo Kuzey Ege 90.0
 - Radyo Semavi
-- Radyo Sembol
 - Radyo Slow Time
 - Radyo Soma FM
-- Radyo Tezene
 - Real FM 97.8
 - RES FM
 - RIK Radio 1
@@ -163,5 +163,5 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 
 ## Son 24 saatte yeniden çalışmaya başlayanlar (2)
 
-- 2AIR FM 107.9
-- RADIO BOB! Woodstock
+- Radyo Sembol
+- Radyo Tezene

@@ -1750,5 +1750,29 @@
     "stationId": "radiorakel-993",
     "name": "radiOrakel 99.3 FM",
     "type": "offline"
+  },
+  {
+    "at": "2027-01-02T01:40:23Z",
+    "stationId": "radyo-tezene",
+    "name": "Radyo Tezene",
+    "type": "recovered"
+  },
+  {
+    "at": "2027-01-02T01:40:23Z",
+    "stationId": "radio-bob-womenofrock",
+    "name": "RADIO BOB! Women Of Rock",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-02T01:40:23Z",
+    "stationId": "radio-bob-woodstock",
+    "name": "RADIO BOB! Woodstock",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-02T01:40:23Z",
+    "stationId": "radyo-sembol",
+    "name": "Radyo Sembol",
+    "type": "recovered"
   }
 ]
