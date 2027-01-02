@@ -1774,5 +1774,23 @@
     "stationId": "radyo-sembol",
     "name": "Radyo Sembol",
     "type": "recovered"
+  },
+  {
+    "at": "2027-01-02T08:31:50Z",
+    "stationId": "mercan-fm-1015",
+    "name": "Mercan FM 101.5",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-02T08:31:50Z",
+    "stationId": "kayu-fm-1008",
+    "name": "KAYÜ FM 100.8",
+    "type": "offline"
+  },
+  {
+    "at": "2027-01-02T08:31:50Z",
+    "stationId": "new_dolu_radyo_95_5",
+    "name": "Dolu Radyo 95.5",
+    "type": "offline"
   }
 ]

@@ -1,10 +1,10 @@
 # RadiOnline günlük yayın raporu
 
-Son güncelleme: **02.01.2027 04:40 (Türkiye saati)**
+Son güncelleme: **02.01.2027 11:31 (Türkiye saati)**
 
 Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrolde başarısız olursa aşağıdaki listeye girer.
 
-## Şu anda yayını olmayanlar (154)
+## Şu anda yayını olmayanlar (157)
 
 - 40ROCK Radio
 - 92.7 Mix FM
@@ -30,6 +30,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Discoland
 - DJ International
 - Doksanlar
+- Dolu Radyo 95.5
 - Easyland
 - Epic Piano - Christmas Piano
 - Epic Piano - Great Concerts
@@ -46,6 +47,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - İTÜ Radyosu Rock
 - Jazzland
 - Karma Türk 90.0
+- KAYÜ FM 100.8
 - KCRW Eclectic24
 - Kral Pop
 - La Suprema 96.1
@@ -55,6 +57,7 @@ Radyolar 20 dakikada bir kontrol edilir. Bir radyo ancak üç ardışık kontrol
 - Main Character
 - Mavi FM Türkiye
 - Medya FM 94.0
+- Mercan FM 101.5
 - Mersin FM 104.6
 - Meteorolojinin Sesi Radyosu
 - Müzeyyen
